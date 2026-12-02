@@ -5,7 +5,7 @@ date: 2026-11-27
 type: news
 category: news
 tags: [cacti, zero-day, sqli, rce, php, popen, monitoring]
-excerpt: "An unpatched Cacti Core 1.2.31 zero-day (4HTTP2ROOT / 4HTTP2SHELL) lets unauthenticated visitors chain stored SQL injection in preview_graphs_per_page and poller_item.arg1 into popen() shell execution when guest access is enabled. No CVE yet. PR #9013 is merged on the 1.2.31 branch, with no tagged release; not in CISA KEV."
+excerpt: "A Cacti Core 1.2.31 zero-day (4HTTP2ROOT / 4HTTP2SHELL) lets unauthenticated visitors chain stored SQL injection in preview_graphs_per_page and poller_item.arg1 into popen() shell execution when guest access is enabled. watchTowr reports exploitation in the wild. Cacti published GHSA-5x85-g4vc-gq53 (CVSS 3.1 8.8) with a 1.2.31 patch; 1.2.32 is not released. No CVE. Not in CISA KEV."
 source: "Church of Malware / watchTowr"
 sourceUrl: "https://watchtowr.com/intelligence/4http2root-cacti-zero-day-faq/"
 draft: false
@@ -18,6 +18,8 @@ On **26 November 2026**, researcher `ek0ms savi0r` (Church of Malware) published
 Both **watchTowr** and **Previdian** (`VULN-2026-0010`) independently analyzed and verified the exploit sequence within hours of release. No CVE identifier or official severity metric has been assigned yet, **no tagged release contains the branch fix merged on 27 November 2026**, and no in-the-wild exploitation has been confirmed; not in CISA KEV catalog `2026.11.25`.
 
 **Update, 27 November 2026 (6:24 PM CST / 00:24 UTC 28 November):** a backport fix, [Cacti PR #9013](https://github.com/Cacti/cacti/pull/9013) (`fix(security): protect profile changes and graph pagination on 1.2.31`), was merged into the `1.2.31` branch. No tagged release, CVE, or GHSA had been published when this was checked, so treat the release as still pending and keep the guest-user mitigation in place.
+
+**Update, 1 December 2026:** watchTowr's FAQ (update dated 29 November) states that 4HTTP2ROOT "is being exploited in the wild". Previdian reports exploitation **attempts** against its Cacti honeypots from 27 November, now 1,841 attempts from 111 source IPs; these are attempts, not confirmed compromises. Cacti published [GHSA-5x85-g4vc-gq53](https://github.com/Cacti/cacti/security/advisories/GHSA-5x85-g4vc-gq53) on 29 November (severity High, CVSS 3.1 8.8, `CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H`), which also documents an authenticated path: any default "Normal User" can make themselves administrator. The advisory names 1.2.32 as the fixed release, but the latest GitHub release is still 1.2.31 (15 June 2026); apply the maintenance patch for 1.2.31 now and keep the guest account disabled. Still no CVE, and not in CISA KEV catalog `2026.11.30`. Sources: [watchTowr FAQ](https://watchtowr.com/intelligence/4http2root-cacti-zero-day-faq/), [Previdian](https://blog.previdian.com/cacti-zero-day-what-we-know-so-far/), [Cacti releases](https://github.com/Cacti/cacti/releases).
 
 ## Why stored defaults bypass validation (4-request chain)
 
@@ -43,6 +45,7 @@ Because Cacti servers routinely store SNMP community strings, device logins, SSH
 
 - [watchTowr — 4HTTP2ROOT FAQ: Cacti Zero-Day Exposure and Fix](https://watchtowr.com/intelligence/4http2root-cacti-zero-day-faq/)
 - [Previdian — Cacti Zero-Day: What We Know So Far (`VULN-2026-0010`)](https://blog.previdian.com/cacti-zero-day-what-we-know-so-far/)
+- [Cacti security advisory GHSA-5x85-g4vc-gq53](https://github.com/Cacti/cacti/security/advisories/GHSA-5x85-g4vc-gq53)
 - [GitHub (`ekomsSavior/Sad-Girls-0day-Club`) — 4http2shell Technical Write-Up](https://github.com/ekomsSavior/Sad-Girls-0day-Club/tree/main/4http2shell)
 - [CVE.now Early Warning — `SZB-2d2e53b206`](https://cve.now/SZB-2d2e53b206.md)
 - [The Hacker News — Unpatched Cacti Zero-Day Enables RCE in Four HTTP Requests](https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html)

@@ -44,6 +44,8 @@ ConnectWise Cloud Backup appears in the FLASH as a campaign, not as a versioned 
 
 On **23–26 November 2026**, four European cyber agencies highlighted `ARTEX` alongside peer agentic tools: **CERT-EU** detailed a **22 October** European Commission ARTEX intrusion affecting HR, medical reimbursement, and translation systems (with an EU Academy name/email leak), **CSIRT Italia** (`BL01/261123/CSIRT-ITA`) documented automated compromises using `ARTEX` and `CyberStrikeAI`, the **UK NCSC** warned of a *"marked rise"* in agentic attacks since September, and **Switzerland’s NCSC** (`BACS`, advisory `26-ki-agenten-1-en`) reported that publicly reachable `ARTEX` and `CyberStrikeAI` deployments **nearly doubled since October 2026**. See [Swiss NCSC Confirms First AI-Agent Cyberattacks](/signals/swiss-ncsc-agentic-ai-intrusions-2026).
 
+**Update, 2 December 2026:** Microsoft linked an ISP intrusion to a CyberStrikeAI console whose operator later switched to a modified ARTEX build called "Hounded". See [Microsoft ties a fast ISP intrusion to a CyberStrikeAI console](/signals/microsoft-cyberstrikeai-isp-intrusion-dec-2026). Source: [Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/).
+
 ## Sources
 
 - [FBI Cyber Branch — 2026-11-13 post](https://x.com/FBICyberBranch/status/2121317398305186287)

@@ -5,7 +5,7 @@ date: 2026-11-25
 type: news
 category: news
 tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix]
-excerpt: "Catalog 2026.11.25 has 102 KEV additions dated 10 September through 25 November that were not in Signals. November 20, 24, and 25 were re-read. Dedicated write-ups already cover Optimizely, php2shell, and SSHole."
+excerpt: "Catalog 2026.11.30 (1,810 entries) adds Rejetto HFS CVE-2026-61500 and TYPO3 CVE-2026-125160 on 30 November, after GeoServer and Drupal on 27 November. 102 additions dated 10 September through 25 November were not in Signals at the first pass. Dedicated write-ups cover Optimizely, php2shell, SSHole and others."
 source: "CISA"
 sourceUrl: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
 draft: false
@@ -17,8 +17,11 @@ Signals already cover the [2–4 September cluster](/signals/cisa-kev-september-
 
 This card is the index for that window. It is not 102 advisories. The 20, 24, and 25 November alerts were opened again and the type names below are CISA’s. Earlier rows are the CVE IDs that pass flagged; their full catalog text was not re-opened one by one. BOD **26-04** still requires federal civilian agencies to prioritize KEV items on publicly exposed assets that yield total control, and to check for compromise before trusting the patch.
 
-Dedicated Signals now filed from this same gap (updated through **27 November**):
+**Update, 1 December 2026:** re-checked against catalog **2026.11.30** (released 30 November 2026, 19:44 UTC, **1,810** entries). Sections for the 27 and 30 November alerts are added below.
 
+Dedicated Signals now filed from this same gap (updated through **1 December**):
+
+- [GreyNoise GT13 Check Point intrusions and Rejetto HFS CVE-2026-61500](/signals/checkpoint-sms-gt13-intrusions-cve-2026-16232) (KEV 30 November for CVE-2026-61500)
 - [Drupal Fail2Install, CVE-2026-132165 and SA-CORE-2026-019](/signals/drupal-fail2install-takeover-cve-2026-136716) (KEV 24 November for CVE-2026-132165; CVE-2026-136716 added 27 November)
 - [GeoServer CVE-2026-120705 and CVE-2026-129243, chain to CVE-2026-129245](/signals/geoserver-preauth-rce-chain-cve-2026-129245) (KEV 27 November)
 - [HPE Juniper Session Smart Conductor RCE, CVE-2026-103406](/signals/juniper-session-smart-conductor-rce-cve-2026-103406) (KEV 25 November)
@@ -31,6 +34,27 @@ Dedicated Signals now filed from this same gap (updated through **27 November**)
 - [Vates Xen Orchestra auth bypass, CVE-2026-133469](/signals/vates-xen-orchestra-auth-bypass-cve-2026-133469) (KEV 25 November)
 - [VMware vCenter CVE-2026-123890 vs VMSA-2026-0011 (CVE-2026-123903)](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 20 November context)
 - [Java4Shell, CVE-2026-114938](/signals/java4shell-openjdk-base64-cve-2026-114938) is the 17 November CISA *alert*. It is not a row in the KEV JSON.
+
+## 30 November: two additions
+
+[CISA's alert](https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog):
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-61500 | Rejetto HTTP File Server (HFS), use of cryptographically weak pseudo-random number generator (PRNG). Due 3 December. Fixed in HFS 3.2.1. GT13 relay use: [dedicated Signal](/signals/checkpoint-sms-gt13-intrusions-cve-2026-16232) |
+| CVE-2026-125160 | TYPO3 CMS, information disclosure. Due 14 December. Fixed in TYPO3 10.4.63, 11.5.57, 12.4.52, 13.4.40 and 14.3.12 per the CVE record (10.x to 12.x are ELTS releases) ([TYPO3-CORE-SA-2026-029](https://news.typo3.com/security/advisory/typo3-core-sa-2026-029)) |
+
+## 27 November: three additions
+
+[CISA's alert](https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog):
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-120705 | OSGeo GeoServer, XML injection. [Dedicated Signal](/signals/geoserver-preauth-rce-chain-cve-2026-129245) |
+| CVE-2026-129243 | OSGeo GeoServer, incorrect authorization. [Dedicated Signal](/signals/geoserver-preauth-rce-chain-cve-2026-129245) |
+| CVE-2026-136716 | Drupal Core, improper check for unusual or exceptional conditions. [Dedicated Signal](/signals/drupal-fail2install-takeover-cve-2026-136716) |
+
+All three had a due date of 30 November.
 
 ## 25 November — ten additions
 
@@ -146,6 +170,8 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 
 ## Sources
 
+- [CISA: two KEV additions, 30 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog)
+- [CISA: three KEV additions, 27 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 - [CISA — 10 KEV additions, 25 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog)
 - [CISA — three KEV additions, 24 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 - [CISA — four KEV additions, 20 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog)
