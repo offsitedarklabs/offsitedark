@@ -5,7 +5,7 @@ date: 2026-11-25
 type: news
 category: news
 tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix]
-excerpt: "Catalog 2026.12.03 (1,811 entries) adds Acronis Backup CVE-2026-87887 on 3 December, after Rejetto HFS CVE-2026-61500 and TYPO3 CVE-2026-125160 on 30 November. 102 additions dated 10 September through 25 November were not in Signals at the first pass. Dedicated write-ups cover Optimizely, php2shell, SSHole and others."
+excerpt: "Catalog 2026.12.04 (1,814 entries) adds PingIDM CVE-2026-80325 and CVE-2026-80326 and Azure API Management CVE-2026-139934 on 4 December, due 7 December, after Acronis Backup CVE-2026-87887 on 3 December and Rejetto HFS CVE-2026-61500 and TYPO3 CVE-2026-125160 on 30 November. 102 additions dated 10 September through 25 November were not in Signals at the first pass. Dedicated write-ups cover Optimizely, php2shell, SSHole and others."
 source: "CISA"
 sourceUrl: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
 draft: false
@@ -21,8 +21,12 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 
 **Update, 3 December 2026:** re-checked against catalog **2026.12.03** (released 3 December 2026, 17:50 UTC, **1,811** entries). The 3 December alert is added below.
 
-Dedicated Signals now filed from this same gap (updated through **3 December**):
+**Update, 4 December 2026:** re-checked against catalog **2026.12.04** (released 4 December 2026, 18:49 UTC, **1,814** entries). The 4 December alert is added below. All three entries are due 7 December, with forensic triage set to Yes.
 
+Dedicated Signals now filed from this same gap (updated through **4 December**):
+
+- [Azure API Management Classic, CVE-2026-139934](/signals/azure-api-management-classic-secrets-exploited-kev-cve-2026-139934) (KEV 4 December)
+- [Ping Identity PingIDM, CVE-2026-80325 and CVE-2026-80326](/signals/ping-identity-pingidm-script-exec-privesc-kev-cve-2026-80325) (KEV 4 December)
 - [Acronis Backup plugin for cPanel and Plesk, CVE-2026-87887](/signals/acronis-backup-cpanel-plesk-info-disclosure-kev-cve-2026-87887) (KEV 3 December)
 - [GreyNoise GT13 Check Point intrusions and Rejetto HFS CVE-2026-61500](/signals/checkpoint-sms-gt13-intrusions-cve-2026-16232) (KEV 30 November for CVE-2026-61500)
 - [Drupal Fail2Install, CVE-2026-132165 and SA-CORE-2026-019](/signals/drupal-fail2install-takeover-cve-2026-136716) (KEV 24 November for CVE-2026-132165; CVE-2026-136716 added 27 November)
@@ -37,6 +41,16 @@ Dedicated Signals now filed from this same gap (updated through **3 December**):
 - [Vates Xen Orchestra auth bypass, CVE-2026-133469](/signals/vates-xen-orchestra-auth-bypass-cve-2026-133469) (KEV 25 November)
 - [VMware vCenter CVE-2026-123890 vs VMSA-2026-0011 (CVE-2026-123903)](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 20 November context)
 - [Java4Shell, CVE-2026-114938](/signals/java4shell-openjdk-base64-cve-2026-114938) is the 17 November CISA *alert*. It is not a row in the KEV JSON.
+
+## 4 December: three additions
+
+[CISA's alert](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog):
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-80325 | Ping Identity PingIDM, incorrect permission assignment for critical resource. Due 7 December. [Dedicated Signal](/signals/ping-identity-pingidm-script-exec-privesc-kev-cve-2026-80325) |
+| CVE-2026-80326 | Ping Identity PingIDM, improper preservation of permissions. Due 7 December. [Dedicated Signal](/signals/ping-identity-pingidm-script-exec-privesc-kev-cve-2026-80325) |
+| CVE-2026-139934 | Microsoft Azure API Management (APIM), incorrect authorization. Due 7 December. Platform fixed 19 November; rotate secrets. [Dedicated Signal](/signals/azure-api-management-classic-secrets-exploited-kev-cve-2026-139934) |
 
 ## 3 December: one addition
 
@@ -181,6 +195,7 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 
 ## Sources
 
+- [CISA: three KEV additions, 4 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 - [CISA: one KEV addition, 3 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog)
 - [CISA: two KEV additions, 30 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 - [CISA: three KEV additions, 27 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog)
