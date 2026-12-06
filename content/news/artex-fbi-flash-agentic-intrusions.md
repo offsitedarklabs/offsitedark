@@ -46,8 +46,11 @@ On **23–26 November 2026**, four European cyber agencies highlighted `ARTEX` a
 
 **Update, 2 December 2026:** Microsoft linked an ISP intrusion to a CyberStrikeAI console whose operator later switched to a modified ARTEX build called "Hounded". See [Microsoft ties a fast ISP intrusion to a CyberStrikeAI console](/signals/microsoft-cyberstrikeai-isp-intrusion-dec-2026). Source: [Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/).
 
+**Update, 5 December 2026:** The FBI followed the FLASH with [PSA I-120526-PSA](https://www.ic3.gov/PSA/2026/PSA261205), which widens the warning from ARTEX to "Super Intelligence (SI)" agentic frameworks in general. It says SI-enabled campaigns have targeted government, law enforcement and other critical infrastructure since at least October 2026, and adds about 100 historically observed IP addresses (vet before blocking, the FBI says they may have been reassigned), the `artex` string in user agents (example `artex-auth-pentest`) and file names, sequential naming patterns, and accounts created within seconds. Observed actor tooling included ADFS and Azure AD B2C probing, Playwright login-flow scripts, Oracle HCM API schema collection, and password spraying through proxies. Its advice: review service principal sign-ins and credential additions, replace long-lived machine credentials with short-lived scoped tokens, rate-limit high-impact business APIs, and automate credential revocation and isolation. No victims or counts are given.
+
 ## Sources
 
+- [FBI IC3: PSA I-120526-PSA (5 Dec 2026)](https://www.ic3.gov/PSA/2026/PSA261205)
 - [FBI Cyber Branch — 2026-11-13 post](https://x.com/FBICyberBranch/status/2121317398305186287)
 - [FBI IC3 — FLASH-20261113-001 (PDF)](https://www.ic3.gov/CSA/2026/261113.pdf)
 - [Censys — ARTEX: Agentic Asbestos (2026-11-05)](https://censys.com/blog/artex-agentic-asbestos/)
