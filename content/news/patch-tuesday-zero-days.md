@@ -35,6 +35,8 @@ Counts depend on who is counting. [BleepingComputer](https://www.bleepingcompute
 
 Microsoft’s own exploited flag for the day is **none**. Rapid7: not aware of exploitation in the wild, public disclosure for three. IT-SB: 0 exploited, 4 publicly disclosed. BleepingComputer’s headline says six zero-days and its body says five publicly disclosed plus one exploited. The one it marks exploited is CVE-2026-42897, Exchange spoofing, and the same paragraph says Microsoft was still working on a full update and was pushing a mitigation through the Exchange Emergency Mitigation Service. That is not an OS cumulative fix, and it is not confirmed by Rapid7 or by the IT-SB scrape. Treat “exploited” for 42897 as BleepingComputer’s reading until the Update Guide says the same thing.
 
+**Update, 7 December 2026:** The Update Guide now marks CVE-2026-42897 as exploited (Exploitation Detected, CVSS 3.1 8.1), and CISA added it to KEV on 15 May 2026. Microsoft fixed it in the June 2026 Exchange security updates. On 6 December 2026 Microsoft disclosed a new exploited OWA flaw in Exchange SE with the same mitigation: [CVE-2026-145693](/signals/microsoft-exchange-owa-email-xss-zero-day-cve-2026-145693). Sources: [MSRC CVE-2026-42897](https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-42897), [CISA KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json).
+
 ## Publicly disclosed, in that day’s OS updates
 
 These are the ones more than one roundup agrees were already public.
