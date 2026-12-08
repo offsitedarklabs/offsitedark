@@ -5,7 +5,7 @@ date: 2026-11-25
 type: news
 category: news
 tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix]
-excerpt: "Catalog 2026.12.04 (1,814 entries) adds PingIDM CVE-2026-80325 and CVE-2026-80326 and Azure API Management CVE-2026-139934 on 4 December, due 7 December, after Acronis Backup CVE-2026-87887 on 3 December and Rejetto HFS CVE-2026-61500 and TYPO3 CVE-2026-125160 on 30 November. 102 additions dated 10 September through 25 November were not in Signals at the first pass. Dedicated write-ups cover Optimizely, php2shell, SSHole and others."
+excerpt: "Catalog 2026.12.07 (1,815 entries) adds the Exchange Server SE OWA zero-day CVE-2026-145693 on 7 December, due 10 December, after PingIDM CVE-2026-80325 and CVE-2026-80326 and Azure API Management CVE-2026-139934 on 4 December and Acronis Backup CVE-2026-87887 on 3 December. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
 source: "CISA"
 sourceUrl: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
 draft: false
@@ -23,7 +23,11 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 
 **Update, 4 December 2026:** re-checked against catalog **2026.12.04** (released 4 December 2026, 18:49 UTC, **1,814** entries). The 4 December alert is added below. All three entries are due 7 December, with forensic triage set to Yes.
 
-Dedicated Signals now filed from this same gap (updated through **4 December**):
+**Update, 7 December 2026:** re-checked against catalog **2026.12.07** (released 7 December 2026, 17:52 UTC, **1,815** entries). The 7 December alert is added below.
+
+Dedicated Signals now filed from this same gap (updated through **7 December**):
+
+- [Microsoft Exchange Server SE OWA zero-day, CVE-2026-145693](/signals/microsoft-exchange-owa-email-xss-zero-day-cve-2026-145693) (KEV 7 December)
 
 - [Azure API Management Classic, CVE-2026-139934](/signals/azure-api-management-classic-secrets-exploited-kev-cve-2026-139934) (KEV 4 December)
 - [Ping Identity PingIDM, CVE-2026-80325 and CVE-2026-80326](/signals/ping-identity-pingidm-script-exec-privesc-kev-cve-2026-80325) (KEV 4 December)
@@ -41,6 +45,14 @@ Dedicated Signals now filed from this same gap (updated through **4 December**):
 - [Vates Xen Orchestra auth bypass, CVE-2026-133469](/signals/vates-xen-orchestra-auth-bypass-cve-2026-133469) (KEV 25 November)
 - [VMware vCenter CVE-2026-123890 vs VMSA-2026-0011 (CVE-2026-123903)](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 20 November context)
 - [Java4Shell, CVE-2026-114938](/signals/java4shell-openjdk-base64-cve-2026-114938) is the 17 November CISA *alert*. It is not a row in the KEV JSON.
+
+## 7 December: one addition
+
+[CISA's alert](https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog):
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-145693 | Microsoft Exchange Server, improper neutralization of input during web page generation (XSS) in Outlook on the web. Due 10 December. Forensic triage Yes. [Dedicated Signal](/signals/microsoft-exchange-owa-email-xss-zero-day-cve-2026-145693) |
 
 ## 4 December: three additions
 
@@ -195,6 +207,7 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 
 ## Sources
 
+- [CISA: one KEV addition, 7 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog)
 - [CISA: three KEV additions, 4 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 - [CISA: one KEV addition, 3 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog)
 - [CISA: two KEV additions, 30 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog)
