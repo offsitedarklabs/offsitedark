@@ -17,6 +17,8 @@ On **18 November 2026**, **F5** published out-of-band notification **K000164058*
 
 Because traffic hits TMM directly through standard virtual servers rather than the control plane, **restricting the BIG-IP management interface does not mitigate these flaws**, and F5 provides **no configuration workarounds** for the six critical RCEs. Shadowserver telemetry cited at disclosure tracked over **177,000** internet-facing BIG-IP deployments and more than **14,600** exposed BIG-IP APM endpoints. No confirmed in-the-wild exploitation has been verified by F5, and none appear in CISA KEV catalog `2026.11.25`.
 
+**Update, 9 December 2026:** A separate APM bug, CVE-2026-145717 (VDI profile, unauthenticated TMM code execution), was added to CISA KEV on 9 December. See [F5 BIG-IP APM CVE-2026-145717](/signals/f5-big-ip-apm-vdi-tmm-rce-kev-cve-2026-145717).
+
 ## Critical & high TMM emergency hotfix CVEs
 
 | CVE | Advisory | CVSS (4.0 / 3.1) | Affected TMM Component |

@@ -4,8 +4,8 @@ slug: "cisa-kev-late-2026-cluster"
 date: 2026-11-25
 type: news
 category: news
-tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix]
-excerpt: "Catalog 2026.12.07 (1,815 entries) adds the Exchange Server SE OWA zero-day CVE-2026-145693 on 7 December, due 10 December, after PingIDM CVE-2026-80325 and CVE-2026-80326 and Azure API Management CVE-2026-139934 on 4 December and Acronis Backup CVE-2026-87887 on 3 December. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
+tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix, cisco, f5]
+excerpt: "Catalog 2026.12.09 (1,819 entries) adds four on 9 December: NemesIIS CVE-2026-142748, F5 BIG-IP APM CVE-2026-145717 and Cisco Secure Email Gateway CVE-2026-131530, all due 12 December, plus F5 AI Guardrails CVE-2026-144435, due 23 December. Earlier: Exchange OWA CVE-2026-145693 on 7 December. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
 source: "CISA"
 sourceUrl: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
 draft: false
@@ -25,8 +25,14 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 
 **Update, 7 December 2026:** re-checked against catalog **2026.12.07** (released 7 December 2026, 17:52 UTC, **1,815** entries). The 7 December alert is added below.
 
-Dedicated Signals now filed from this same gap (updated through **7 December**):
+**Update, 9 December 2026:** re-checked against catalog **2026.12.09** (released 9 December 2026, 16:44 UTC, **1,819** entries). Catalog 2026.12.08 added nothing. The four 9 December additions are below. Three are due 12 December with forensic triage Yes.
 
+Dedicated Signals now filed from this same gap (updated through **9 December**):
+
+- [.NET Framework NemesIIS, CVE-2026-142748](/signals/dotnet-nemesiis-aspnet-request-path-code-injection-cve-2026-142748) (KEV 9 December)
+- [F5 BIG-IP APM VDI, CVE-2026-145717](/signals/f5-big-ip-apm-vdi-tmm-rce-kev-cve-2026-145717) (KEV 9 December)
+- [F5 AI Guardrails and Red Team SSRF, CVE-2026-144435](/signals/f5-ai-guardrails-red-team-ssrf-kev-cve-2026-144435) (KEV 9 December)
+- [Cisco Secure Email Gateway, CVE-2026-131530](/signals/cisco-secure-email-gateway-antispam-header-root-rce-kev-cve-2026-131530) (KEV 9 December)
 - [Microsoft Exchange Server SE OWA zero-day, CVE-2026-145693](/signals/microsoft-exchange-owa-email-xss-zero-day-cve-2026-145693) (KEV 7 December)
 
 - [Azure API Management Classic, CVE-2026-139934](/signals/azure-api-management-classic-secrets-exploited-kev-cve-2026-139934) (KEV 4 December)
@@ -45,6 +51,17 @@ Dedicated Signals now filed from this same gap (updated through **7 December**):
 - [Vates Xen Orchestra auth bypass, CVE-2026-133469](/signals/vates-xen-orchestra-auth-bypass-cve-2026-133469) (KEV 25 November)
 - [VMware vCenter CVE-2026-123890 vs VMSA-2026-0011 (CVE-2026-123903)](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 20 November context)
 - [Java4Shell, CVE-2026-114938](/signals/java4shell-openjdk-base64-cve-2026-114938) is the 17 November CISA *alert*. It is not a row in the KEV JSON.
+
+## 9 December: four additions
+
+CISA's alert page for this date was not found at check time; rows below are from the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.09.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-142748 | Microsoft .NET Framework, code injection. Due 12 December. Forensic triage Yes. [Dedicated Signal](/signals/dotnet-nemesiis-aspnet-request-path-code-injection-cve-2026-142748) |
+| CVE-2026-145717 | F5 BIG-IP APM, eval injection. Due 12 December. Forensic triage Yes. [Dedicated Signal](/signals/f5-big-ip-apm-vdi-tmm-rce-kev-cve-2026-145717) |
+| CVE-2026-144435 | F5 AI Guardrails and Red Team, server-side request forgery. Due 23 December. Forensic triage No. [Dedicated Signal](/signals/f5-ai-guardrails-red-team-ssrf-kev-cve-2026-144435) |
+| CVE-2026-131530 | Cisco Secure Email Gateway, eval injection. Due 12 December. Forensic triage Yes. [Dedicated Signal](/signals/cisco-secure-email-gateway-antispam-header-root-rce-kev-cve-2026-131530) |
 
 ## 7 December: one addition
 
@@ -207,6 +224,7 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 
 ## Sources
 
+- [CISA KEV JSON feed, catalog 2026.12.09](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
 - [CISA: one KEV addition, 7 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog)
 - [CISA: three KEV additions, 4 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 - [CISA: one KEV addition, 3 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog)
