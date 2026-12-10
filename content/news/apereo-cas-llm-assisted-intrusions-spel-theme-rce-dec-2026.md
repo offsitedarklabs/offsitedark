@@ -40,6 +40,8 @@ CrowdStrike assesses with moderate confidence that the actor used a custom or fi
 
 ## Exploitation status
 
+**Update, 9 December 2026:** CISA added the kernel bug from Case 1, CVE-2026-52910, to KEV on 9 December (catalog `2026.12.09`, due 12 December). See [the Linux kernel Signal](/signals/linux-kernel-bpf-reuseport-uaf-lpe-kev-cve-2026-52910). Source: [CISA alert](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog).
+
 - **In the wild:** three intrusions in October 2026, reported by CrowdStrike on 7 December 2026.
 - **Public PoC:** none checked for this Signal.
 - **CVE:** none assigned.

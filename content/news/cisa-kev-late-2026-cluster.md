@@ -5,7 +5,7 @@ date: 2026-11-25
 type: news
 category: news
 tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix, cisco, f5]
-excerpt: "Catalog 2026.12.09 (1,819 entries) adds four on 9 December: NemesIIS CVE-2026-142748, F5 BIG-IP APM CVE-2026-145717 and Cisco Secure Email Gateway CVE-2026-131530, all due 12 December, plus F5 AI Guardrails CVE-2026-144435, due 23 December. Earlier: Exchange OWA CVE-2026-145693 on 7 December. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
+excerpt: "Catalog 2026.12.09 (1,821 entries) adds six on 9 December: NemesIIS CVE-2026-142748, F5 BIG-IP APM CVE-2026-145717, Cisco Secure Email Gateway CVE-2026-131530 and Linux kernel CVE-2026-52910, all due 12 December, plus F5 AI Guardrails CVE-2026-144435 and WhatsApp for Android CVE-2026-23871, due 23 December. Earlier: Exchange OWA CVE-2026-145693 on 7 December. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
 source: "CISA"
 sourceUrl: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
 draft: false
@@ -27,11 +27,15 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 
 **Update, 9 December 2026:** re-checked against catalog **2026.12.09** (released 9 December 2026, 16:44 UTC, **1,819** entries). Catalog 2026.12.08 added nothing. The four 9 December additions are below. Three are due 12 December with forensic triage Yes.
 
+**Update, 9 December 2026 (evening):** the 9 December release was re-issued at 20:16 UTC at **1,821** entries. CISA's alert now exists and lists **six** additions for the day. The two new rows are the Linux kernel and WhatsApp for Android.
+
 Dedicated Signals now filed from this same gap (updated through **9 December**):
 
 - [.NET Framework NemesIIS, CVE-2026-142748](/signals/dotnet-nemesiis-aspnet-request-path-code-injection-cve-2026-142748) (KEV 9 December)
 - [F5 BIG-IP APM VDI, CVE-2026-145717](/signals/f5-big-ip-apm-vdi-tmm-rce-kev-cve-2026-145717) (KEV 9 December)
 - [F5 AI Guardrails and Red Team SSRF, CVE-2026-144435](/signals/f5-ai-guardrails-red-team-ssrf-kev-cve-2026-144435) (KEV 9 December)
+- [Linux kernel BPF reuseport use-after-free, CVE-2026-52910](/signals/linux-kernel-bpf-reuseport-uaf-lpe-kev-cve-2026-52910) (KEV 9 December)
+- [WhatsApp for Android ad-reply IP leak, CVE-2026-23871](/signals/whatsapp-android-click-to-whatsapp-ad-reply-ip-leak-kev-cve-2026-23871) (KEV 9 December)
 - [Cisco Secure Email Gateway, CVE-2026-131530](/signals/cisco-secure-email-gateway-antispam-header-root-rce-kev-cve-2026-131530) (KEV 9 December)
 - [Microsoft Exchange Server SE OWA zero-day, CVE-2026-145693](/signals/microsoft-exchange-owa-email-xss-zero-day-cve-2026-145693) (KEV 7 December)
 
@@ -52,9 +56,9 @@ Dedicated Signals now filed from this same gap (updated through **9 December**):
 - [VMware vCenter CVE-2026-123890 vs VMSA-2026-0011 (CVE-2026-123903)](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 20 November context)
 - [Java4Shell, CVE-2026-114938](/signals/java4shell-openjdk-base64-cve-2026-114938) is the 17 November CISA *alert*. It is not a row in the KEV JSON.
 
-## 9 December: four additions
+## 9 December: six additions
 
-CISA's alert page for this date was not found at check time; rows below are from the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.09.
+From [CISA's alert](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog) and the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.09.
 
 | CVE | CISA's name |
 |-----|-------------|
@@ -62,6 +66,8 @@ CISA's alert page for this date was not found at check time; rows below are from
 | CVE-2026-145717 | F5 BIG-IP APM, eval injection. Due 12 December. Forensic triage Yes. [Dedicated Signal](/signals/f5-big-ip-apm-vdi-tmm-rce-kev-cve-2026-145717) |
 | CVE-2026-144435 | F5 AI Guardrails and Red Team, server-side request forgery. Due 23 December. Forensic triage No. [Dedicated Signal](/signals/f5-ai-guardrails-red-team-ssrf-kev-cve-2026-144435) |
 | CVE-2026-131530 | Cisco Secure Email Gateway, eval injection. Due 12 December. Forensic triage Yes. [Dedicated Signal](/signals/cisco-secure-email-gateway-antispam-header-root-rce-kev-cve-2026-131530) |
+| CVE-2026-52910 | Linux Kernel, BPF reuseport race condition. Due 12 December. Forensic triage Yes. [Dedicated Signal](/signals/linux-kernel-bpf-reuseport-uaf-lpe-kev-cve-2026-52910) |
+| CVE-2026-23871 | Meta Platforms WhatsApp, improper input validation. Due 23 December. Forensic triage No. [Dedicated Signal](/signals/whatsapp-android-click-to-whatsapp-ad-reply-ip-leak-kev-cve-2026-23871) |
 
 ## 7 December: one addition
 
@@ -225,6 +231,7 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 ## Sources
 
 - [CISA KEV JSON feed, catalog 2026.12.09](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
+- [CISA: six KEV additions, 9 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog)
 - [CISA: one KEV addition, 7 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog)
 - [CISA: three KEV additions, 4 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 - [CISA: one KEV addition, 3 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog)
