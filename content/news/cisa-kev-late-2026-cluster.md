@@ -5,7 +5,7 @@ date: 2026-11-25
 type: news
 category: news
 tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix, cisco, f5]
-excerpt: "Catalog 2026.12.09 (1,821 entries) adds six on 9 December: NemesIIS CVE-2026-142748, F5 BIG-IP APM CVE-2026-145717, Cisco Secure Email Gateway CVE-2026-131530 and Linux kernel CVE-2026-52910, all due 12 December, plus F5 AI Guardrails CVE-2026-144435 and WhatsApp for Android CVE-2026-23871, due 23 December. Earlier: Exchange OWA CVE-2026-145693 on 7 December. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
+excerpt: "Catalog 2026.12.10 (1,824 entries) adds three on 10 December: JetBrains TeamCity CVE-2026-136858 and FortiManager/FortiAnalyzer CVE-2026-147577, due 13 December, and PAN-OS CVE-2026-0342, due 24 December. On 9 December: NemesIIS CVE-2026-142748, F5 BIG-IP APM, Cisco Secure Email Gateway, Linux kernel CVE-2026-52910, F5 AI Guardrails and WhatsApp. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
 source: "CISA"
 sourceUrl: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
 draft: false
@@ -29,8 +29,13 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 
 **Update, 9 December 2026 (evening):** the 9 December release was re-issued at 20:16 UTC at **1,821** entries. CISA's alert now exists and lists **six** additions for the day. The two new rows are the Linux kernel and WhatsApp for Android.
 
-Dedicated Signals now filed from this same gap (updated through **9 December**):
+**Update, 10 December 2026:** re-checked against catalog **2026.12.10** (released 10 December 2026, 17:25 UTC, **1,824** entries). The three 10 December additions are below. CISA's alert page for the day was not live at check time, so the rows come from the JSON feed.
 
+Dedicated Signals now filed from this same gap (updated through **10 December**):
+
+- [JetBrains TeamCity agent takeover, CVE-2026-136858](/signals/jetbrains-teamcity-agent-registration-auth-bypass-cve-2026-136858) (KEV 10 December)
+- [FortiManager and FortiAnalyzer auth bypass, CVE-2026-147577](/signals/fortinet-fortimanager-fortianalyzer-auth-bypass-exploited-cve-2026-147577) (KEV 10 December)
+- [PAN-OS SAML signature validation, CVE-2026-0342](/signals/palo-alto-pan-os-saml-signature-validation-dos-ssrf-cve-2026-0342) (KEV 10 December)
 - [.NET Framework NemesIIS, CVE-2026-142748](/signals/dotnet-nemesiis-aspnet-request-path-code-injection-cve-2026-142748) (KEV 9 December)
 - [F5 BIG-IP APM VDI, CVE-2026-145717](/signals/f5-big-ip-apm-vdi-tmm-rce-kev-cve-2026-145717) (KEV 9 December)
 - [F5 AI Guardrails and Red Team SSRF, CVE-2026-144435](/signals/f5-ai-guardrails-red-team-ssrf-kev-cve-2026-144435) (KEV 9 December)
@@ -55,6 +60,16 @@ Dedicated Signals now filed from this same gap (updated through **9 December**):
 - [Vates Xen Orchestra auth bypass, CVE-2026-133469](/signals/vates-xen-orchestra-auth-bypass-cve-2026-133469) (KEV 25 November)
 - [VMware vCenter CVE-2026-123890 vs VMSA-2026-0011 (CVE-2026-123903)](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 20 November context)
 - [Java4Shell, CVE-2026-114938](/signals/java4shell-openjdk-base64-cve-2026-114938) is the 17 November CISA *alert*. It is not a row in the KEV JSON.
+
+## 10 December: three additions
+
+From the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.10.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-136858 | JetBrains TeamCity, authorization bypass through user-controlled key. Due 13 December. Forensic triage Yes. [Dedicated Signal](/signals/jetbrains-teamcity-agent-registration-auth-bypass-cve-2026-136858) |
+| CVE-2026-147577 | Fortinet FortiAnalyzer and FortiManager, improper authentication. Due 13 December. Forensic triage Yes. [Dedicated Signal](/signals/fortinet-fortimanager-fortianalyzer-auth-bypass-exploited-cve-2026-147577) |
+| CVE-2026-0342 | Palo Alto PAN-OS, improper verification of cryptographic signature. Due 24 December. Forensic triage No. [Dedicated Signal](/signals/palo-alto-pan-os-saml-signature-validation-dos-ssrf-cve-2026-0342) |
 
 ## 9 December: six additions
 
@@ -230,7 +245,7 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 
 ## Sources
 
-- [CISA KEV JSON feed, catalog 2026.12.09](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
+- [CISA KEV JSON feed, catalog 2026.12.10](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
 - [CISA: six KEV additions, 9 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog)
 - [CISA: one KEV addition, 7 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog)
 - [CISA: three KEV additions, 4 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog)
