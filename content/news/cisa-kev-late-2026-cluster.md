@@ -5,7 +5,7 @@ date: 2026-11-25
 type: news
 category: news
 tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix, cisco, f5]
-excerpt: "Catalog 2026.12.10 (1,824 entries) adds three on 10 December: JetBrains TeamCity CVE-2026-136858 and FortiManager/FortiAnalyzer CVE-2026-147577, due 13 December, and PAN-OS CVE-2026-0342, due 24 December. On 9 December: NemesIIS CVE-2026-142748, F5 BIG-IP APM, Cisco Secure Email Gateway, Linux kernel CVE-2026-52910, F5 AI Guardrails and WhatsApp. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
+excerpt: "Catalog 2026.12.10 (1,825 entries) adds four on 10 December: JetBrains TeamCity CVE-2026-136858, FortiManager/FortiAnalyzer CVE-2026-147577 and Microsoft IIS CVE-2026-105519, due 13 December, and PAN-OS CVE-2026-0342, due 24 December. On 9 December: NemesIIS CVE-2026-142748, F5 BIG-IP APM, Cisco Secure Email Gateway, Linux kernel CVE-2026-52910, F5 AI Guardrails and WhatsApp. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
 source: "CISA"
 sourceUrl: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
 draft: false
@@ -31,8 +31,11 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 
 **Update, 10 December 2026:** re-checked against catalog **2026.12.10** (released 10 December 2026, 17:25 UTC, **1,824** entries). The three 10 December additions are below. CISA's alert page for the day was not live at check time, so the rows come from the JSON feed.
 
+**Update, 10 December 2026 (evening):** the 10 December release was re-issued at 20:48 UTC at **1,825** entries. The new row is Microsoft IIS CVE-2026-105519, due 13 December.
+
 Dedicated Signals now filed from this same gap (updated through **10 December**):
 
+- [Microsoft IIS path equivalence, CVE-2026-105519](/signals/microsoft-iis-path-equivalence-out-of-band-exploited-kev-cve-2026-105519) (KEV 10 December)
 - [JetBrains TeamCity agent takeover, CVE-2026-136858](/signals/jetbrains-teamcity-agent-registration-auth-bypass-cve-2026-136858) (KEV 10 December)
 - [FortiManager and FortiAnalyzer auth bypass, CVE-2026-147577](/signals/fortinet-fortimanager-fortianalyzer-auth-bypass-exploited-cve-2026-147577) (KEV 10 December)
 - [PAN-OS SAML signature validation, CVE-2026-0342](/signals/palo-alto-pan-os-saml-signature-validation-dos-ssrf-cve-2026-0342) (KEV 10 December)
@@ -61,7 +64,7 @@ Dedicated Signals now filed from this same gap (updated through **10 December**)
 - [VMware vCenter CVE-2026-123890 vs VMSA-2026-0011 (CVE-2026-123903)](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 20 November context)
 - [Java4Shell, CVE-2026-114938](/signals/java4shell-openjdk-base64-cve-2026-114938) is the 17 November CISA *alert*. It is not a row in the KEV JSON.
 
-## 10 December: three additions
+## 10 December: four additions
 
 From the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.10.
 
@@ -70,6 +73,7 @@ From the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_ex
 | CVE-2026-136858 | JetBrains TeamCity, authorization bypass through user-controlled key. Due 13 December. Forensic triage Yes. [Dedicated Signal](/signals/jetbrains-teamcity-agent-registration-auth-bypass-cve-2026-136858) |
 | CVE-2026-147577 | Fortinet FortiAnalyzer and FortiManager, improper authentication. Due 13 December. Forensic triage Yes. [Dedicated Signal](/signals/fortinet-fortimanager-fortianalyzer-auth-bypass-exploited-cve-2026-147577) |
 | CVE-2026-0342 | Palo Alto PAN-OS, improper verification of cryptographic signature. Due 24 December. Forensic triage No. [Dedicated Signal](/signals/palo-alto-pan-os-saml-signature-validation-dos-ssrf-cve-2026-0342) |
+| CVE-2026-105519 | Microsoft Windows, improper resolution of path equivalence (IIS). Due 13 December. Forensic triage Yes. [Dedicated Signal](/signals/microsoft-iis-path-equivalence-out-of-band-exploited-kev-cve-2026-105519) |
 
 ## 9 December: six additions
 
