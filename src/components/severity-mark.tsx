@@ -16,7 +16,7 @@ export function SeverityMark({
 }) {
   const showScore = part !== "status";
   const showStatus = part !== "score";
-  const scored = showScore && facets.band != null && facets.score != null;
+  const scored = showScore && facets.score != null;
   const kev = showStatus && facets.status === "kev";
   const unverified = showStatus && facets.status === "unverified";
   const open =
@@ -24,22 +24,21 @@ export function SeverityMark({
 
   if (!scored && !kev && !unverified && !open) return null;
 
-  const score =
-    facets.score == null
-      ? null
-      : Number.isInteger(facets.score)
-        ? String(facets.score)
-        : facets.score.toFixed(1);
+  const scoreText = scored
+    ? Number.isInteger(facets.score)
+      ? String(facets.score)
+      : facets.score.toFixed(1)
+    : null;
 
   return (
     <span className="severity-marks">
-      {scored && facets.band && score && (
+      {scored && scoreText && (
         <span className={`sev sev-${facets.band}`}>
           {compact
-            ? score
+            ? scoreText
             : facets.mixed
-              ? `${severityLabel(facets.band)} up to ${score}`
-              : `${severityLabel(facets.band)} ${score}`}
+              ? `${severityLabel(facets.band)} up to ${scoreText}`
+              : `${severityLabel(facets.band)} ${scoreText}`}
         </span>
       )}
       {kev && <span className="status-kev">KEV</span>}

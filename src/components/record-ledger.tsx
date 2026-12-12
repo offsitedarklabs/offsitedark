@@ -4,9 +4,9 @@ import { MarkKey } from "@/components/mark-key";
 import { SeverityMark } from "@/components/severity-mark";
 import { formatDate } from "@/lib/format";
 import { recordFacets } from "@/lib/record-facets";
-import type { Post } from "@/lib/post";
+import type { NewsPost } from "@/lib/post";
 
-export function RecordLedger({ posts }: { posts: Post[] }) {
+export function RecordLedger({ posts }: { posts: NewsPost[] }) {
   if (posts.length === 0) return null;
 
   return (
@@ -22,7 +22,7 @@ export function RecordLedger({ posts }: { posts: Post[] }) {
           All signals
         </Link>
       </div>
-      <MarkKey variant="strip" />
+      <MarkKey />
       <div className="record-ledger-columns" aria-hidden>
         <span>Record</span>
         <span>Status</span>

@@ -30,7 +30,7 @@ function EntryRowContent({
       <span className="min-w-0 flex-1 font-serif text-lg md:text-xl">{post.title}</span>
       <span className="flex shrink-0 items-center gap-2">
         {facets && <SeverityMark facets={facets} compact />}
-        {post.wip && <span className="meta">WIP</span>}
+        {post.type === "research" && post.wip && <span className="meta">WIP</span>}
         <span className="meta hidden lg:inline">{post.category}</span>
       </span>
     </>

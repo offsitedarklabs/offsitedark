@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { GrepsLedger } from "@/components/greps-ledger";
+import { IndexHero } from "@/components/index-hero";
 import { getGrepPosts } from "@/lib/content";
 import { buildPageMetadata } from "@/lib/metadata";
 
@@ -9,12 +10,7 @@ export default function GrepsPage() {
 
   return (
     <div>
-      <div className="bg-red px-4 py-6 md:px-8">
-        <p className="meta text-black/60">Community Index</p>
-        <h1 className="font-display text-[clamp(3rem,10vw,7rem)] leading-none text-black">
-          GREPS
-        </h1>
-      </div>
+      <IndexHero eyebrow="Community Index" title="GREPS" />
 
       <div className="cell border-x-0 px-6 py-4 md:px-10">
         <p className="max-w-3xl font-serif text-base italic leading-relaxed text-white/60 md:text-lg">

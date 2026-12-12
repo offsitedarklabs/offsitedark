@@ -116,7 +116,7 @@ export function ToolDetailSections({ tool }: { tool: RegistryTool }) {
         </>
       )}
 
-      {tool.metasploit && (
+      {tool.category === "metasploit" && (
         <>
           <Section title="Modules">
             <div className="not-prose red-grid-2 my-8">

@@ -1,3 +1,4 @@
+import { IndexHero } from "@/components/index-hero";
 import { ToolsIndex } from "@/components/tools-index";
 import { getKaliTools } from "@/lib/kali-tools";
 import { buildPageMetadata } from "@/lib/metadata";
@@ -14,12 +15,7 @@ export default function ToolsPage() {
 
   return (
     <div>
-      <div className="bg-red px-4 py-6 md:px-8">
-        <p className="meta text-black/60">Reference Index</p>
-        <h1 className="font-display text-[clamp(3rem,10vw,7rem)] leading-none text-black">
-          TOOLS
-        </h1>
-      </div>
+      <IndexHero eyebrow="Reference Index" title="TOOLS" />
 
       <div className="cell border-x-0 px-6 py-4 md:px-10">
         <p className="max-w-3xl font-serif text-base italic leading-relaxed text-white/60 md:text-lg">

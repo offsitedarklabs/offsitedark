@@ -5,9 +5,9 @@ import { SeverityMark } from "@/components/severity-mark";
 import { formatDate } from "@/lib/format";
 import { getSignalPreviewMarkdown } from "@/lib/featured-signal";
 import { recordFacets } from "@/lib/record-facets";
-import type { Post } from "@/lib/post";
+import type { NewsPost } from "@/lib/post";
 
-export function FeaturedSignal({ post }: { post: Post }) {
+export function FeaturedSignal({ post }: { post: NewsPost }) {
   const href = `/signals/${post.slug}`;
   const preview = getSignalPreviewMarkdown(post.content);
   const facets = recordFacets(post);
