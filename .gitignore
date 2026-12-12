@@ -45,6 +45,10 @@ yarn.lock
 .DS_Store
 *.pem
 
+# local poteto / audit artifacts (not for commit by default)
+.audit/
+decisions.tsv
+
 # debug
 npm-debug.log*
 yarn-debug.log*

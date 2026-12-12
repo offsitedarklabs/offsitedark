@@ -1,38 +1,31 @@
 import { getKaliTools } from "@/lib/kali-tools";
-import { getContentTier, getToolEnrichment } from "@/lib/tools-content";
-import type { ToolContentTier } from "@/lib/tools-content";
+import { getToolEnrichment } from "@/lib/tools-content";
+import type { ToolEnrichment } from "@/lib/tools-content";
 import {
   EXTERNAL_LINKS,
   METASPLOIT_SECTION,
   POPULAR_TOOLS,
 } from "@/lib/tools-data";
 
-export type ToolCategory = "popular" | "link" | "kali" | "metasploit";
-
-export interface ToolCommand {
-  label: string;
-  code: string;
-}
-
-export interface RegistryTool {
+interface RegistryEntryBase {
   slug: string;
   name: string;
   description: string;
   externalHref?: string;
-  category: ToolCategory;
   tags?: string[];
-  kaliLetter?: string;
-  metasploit?: typeof METASPLOIT_SECTION;
-  contentTier: ToolContentTier;
-  overview?: string[];
-  useCases?: string[];
-  commands?: ToolCommand[];
-  features?: string[];
-  defense?: string[];
-  related?: string[];
 }
 
-type BaseRegistryTool = Omit<RegistryTool, "contentTier">;
+type RegistryEntry =
+  | (RegistryEntryBase & { category: "popular" | "link" })
+  | (RegistryEntryBase & { category: "kali"; kaliLetter: string })
+  | (RegistryEntryBase & {
+      category: "metasploit";
+      metasploit: typeof METASPLOIT_SECTION;
+    });
+
+export type RegistryTool = RegistryEntry & ToolEnrichment;
+
+export type ToolCategory = RegistryTool["category"];
 
 const CATEGORY_LABELS: Record<ToolCategory, string> = {
   popular: "Market",
@@ -52,8 +45,8 @@ export function slugifyToolName(name: string): string {
     .replace(/^-+|-+$/g, "");
 }
 
-function buildRegistry(): Map<string, BaseRegistryTool> {
-  const registry = new Map<string, BaseRegistryTool>();
+function buildRegistry(): Map<string, RegistryEntry> {
+  const registry = new Map<string, RegistryEntry>();
 
   for (const tool of POPULAR_TOOLS) {
     const slug = slugifyToolName(tool.name);
@@ -106,9 +99,9 @@ function buildRegistry(): Map<string, BaseRegistryTool> {
   return registry;
 }
 
-let cachedRegistry: Map<string, BaseRegistryTool> | null = null;
+let cachedRegistry: Map<string, RegistryEntry> | null = null;
 
-function getRegistry(): Map<string, BaseRegistryTool> {
+function getRegistry(): Map<string, RegistryEntry> {
   cachedRegistry ??= buildRegistry();
   return cachedRegistry;
 }
@@ -123,7 +116,6 @@ export function getToolBySlug(slug: string): RegistryTool | undefined {
   const enrichment = getToolEnrichment(slug);
   return {
     ...base,
-    contentTier: getContentTier(slug),
     ...enrichment,
   };
 }

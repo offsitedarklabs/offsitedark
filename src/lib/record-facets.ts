@@ -2,14 +2,18 @@ export type SeverityBand = "critical" | "high" | "medium" | "low";
 
 export type RecordStatus = "kev" | "not-kev" | "unverified";
 
-export type RecordFacets = {
+type RecordFacetsBase = {
   cve: string | null;
-  score: number | null;
-  mixed: boolean;
-  band: SeverityBand | null;
   status: RecordStatus | null;
   org: string | null;
 };
+
+/** Score, band, and mixed travel together. No score means no band and not mixed. */
+export type RecordFacets = RecordFacetsBase &
+  (
+    | { score: null; band: null; mixed: false }
+    | { score: number; band: SeverityBand; mixed: boolean }
+  );
 
 type FacetInput = {
   title: string;
@@ -141,13 +145,20 @@ export function recordFacets(input: FacetInput): RecordFacets {
   const unique = [...new Set(scores)];
   const score = unique.length > 0 ? Math.max(...unique) : null;
 
-  return {
+  const base = {
     cve: firstCve(input.title) ?? firstCve(input.excerpt ?? "") ?? firstCve(body),
-    score,
-    mixed: unique.length > 1,
-    band: score == null ? null : bandFor(score),
     status: statusFor(lead, tags) ?? statusFor(body, []),
     org: orgFor(input.source, tags),
+  };
+
+  if (score == null) {
+    return { ...base, score: null, band: null, mixed: false };
+  }
+  return {
+    ...base,
+    score,
+    band: bandFor(score),
+    mixed: unique.length > 1,
   };
 }
 

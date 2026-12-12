@@ -8,12 +8,11 @@ export interface GrepPost {
   category: GrepCategory;
   tags: string[];
   excerpt: string;
-  draft?: boolean;
   author: string;
   hfModelId: string;
   hfUrl: string;
-  source?: string;
-  sourceUrl?: string;
+  source: string;
+  sourceUrl: string;
   downloads?: number;
   likes?: number;
   pipelineTag?: string;
