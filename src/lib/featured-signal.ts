@@ -1,15 +1,15 @@
 import { getNewsPosts } from "./content";
-import type { Post } from "./post";
+import type { NewsPost } from "./post";
 
 const RECENT_WINDOW_DAYS = 14;
 const CANDIDATE_CAP = 12;
 const MS_PER_DAY = 86_400_000;
 
-function haystack(post: Post): string {
+function haystack(post: NewsPost): string {
   return `${post.title}\n${post.excerpt}\n${post.tags.join(" ")}\n${post.content.slice(0, 4000)}`.toLowerCase();
 }
 
-function interestScore(post: Post, now: number): number {
+function interestScore(post: NewsPost, now: number): number {
   const posted = Date.parse(post.date);
   const ageDays = Number.isNaN(posted)
     ? RECENT_WINDOW_DAYS
@@ -38,7 +38,7 @@ function interestScore(post: Post, now: number): number {
   return recency + interest;
 }
 
-export function getFeaturedNewsSignal(): Post | undefined {
+export function getFeaturedNewsSignal(): NewsPost | undefined {
   const posts = getNewsPosts();
   if (posts.length === 0) return undefined;
 

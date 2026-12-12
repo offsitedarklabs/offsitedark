@@ -37,6 +37,27 @@ export const CATEGORIES = [
 
 export type Category = (typeof CATEGORIES)[number];
 
+/** Research archive filters — every Category except the news channel. */
+export const RESEARCH_CATEGORIES = [
+  "malware",
+  "reversing",
+  "infra",
+  "tools",
+  "ai",
+] as const satisfies ReadonlyArray<Exclude<Category, "news">>;
+
+export type ResearchCategory = (typeof RESEARCH_CATEGORIES)[number];
+
+export function parseResearchCategory(
+  raw: string | undefined,
+): ResearchCategory | undefined {
+  if (!raw) return undefined;
+  for (const category of RESEARCH_CATEGORIES) {
+    if (category === raw) return category;
+  }
+  return undefined;
+}
+
 export const GREP_CATEGORIES = [
   "recent-upload",
   "abliterated",

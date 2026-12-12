@@ -1,4 +1,4 @@
-import { GREP_CATEGORIES, type GrepCategory } from "./constants";
+import { GREP_CATEGORIES } from "./constants";
 import type { GrepPreview } from "./grep";
 
 export const GREP_FILTERS = ["all", ...GREP_CATEGORIES] as const;
@@ -20,7 +20,7 @@ export function grepMatchesCategoryFilter(
   filter: GrepFilter,
 ): boolean {
   if (filter === "all") return true;
-  return post.category === (filter as GrepCategory);
+  return post.category === filter;
 }
 
 export function grepMatchesSearch(post: GrepPreview, query: string): boolean {

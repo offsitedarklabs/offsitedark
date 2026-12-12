@@ -11,5 +11,3 @@ export interface ToolEnrichment {
   defense?: string[];
   related?: string[];
 }
-
-export type ToolContentTier = "rich" | "enhanced" | "baseline";

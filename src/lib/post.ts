@@ -1,31 +1,41 @@
-import type { Category } from "./constants";
+import type { Category, ResearchCategory } from "./constants";
 import type { RecordFacets } from "./record-facets";
 
-export type ContentType = "research" | "news";
-
-export interface Post {
+interface PostFields {
   title: string;
   slug: string;
   date: string;
-  type: ContentType;
-  category: Category;
   tags: string[];
   excerpt: string;
-  draft?: boolean;
-  wip?: boolean;
-  source?: string;
-  sourceUrl?: string;
   content: string;
   readingMinutes: number;
 }
 
-export type EntryRowData = Pick<
-  Post,
-  "date" | "title" | "category" | "slug" | "type" | "wip"
->;
+export interface ResearchPost extends PostFields {
+  type: "research";
+  category: ResearchCategory;
+  wip: boolean;
+}
+
+export interface NewsPost extends PostFields {
+  type: "news";
+  category: Category;
+  source?: string;
+  sourceUrl?: string;
+}
+
+export type Post = ResearchPost | NewsPost;
+
+export type ContentType = Post["type"];
+
+type RowFields = "date" | "title" | "category" | "slug" | "type";
+
+export type EntryRowData =
+  | Pick<ResearchPost, RowFields | "wip">
+  | Pick<NewsPost, RowFields>;
 
 export type SignalPreview = Pick<
-  Post,
+  NewsPost,
   "slug" | "title" | "date" | "excerpt" | "source" | "category" | "tags"
 > & {
   facets: RecordFacets;
