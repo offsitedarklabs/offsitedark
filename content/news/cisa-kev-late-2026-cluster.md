@@ -5,7 +5,7 @@ date: 2026-11-25
 type: news
 category: news
 tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix, cisco, f5]
-excerpt: "Catalog 2026.12.10 (1,825 entries) adds four on 10 December: JetBrains TeamCity CVE-2026-136858, FortiManager/FortiAnalyzer CVE-2026-147577 and Microsoft IIS CVE-2026-105519, due 13 December, and PAN-OS CVE-2026-0342, due 24 December. On 9 December: NemesIIS CVE-2026-142748, F5 BIG-IP APM, Cisco Secure Email Gateway, Linux kernel CVE-2026-52910, F5 AI Guardrails and WhatsApp. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
+excerpt: "Catalog 2026.12.11 (1,826 entries) adds Vite CVE-2026-140097 on 11 December, due 14 December. On 10 December: JetBrains TeamCity CVE-2026-136858, FortiManager/FortiAnalyzer CVE-2026-147577 and Microsoft IIS CVE-2026-105519, due 13 December, and PAN-OS CVE-2026-0342, due 24 December. On 9 December: NemesIIS CVE-2026-142748, F5 BIG-IP APM, Cisco Secure Email Gateway, Linux kernel CVE-2026-52910, F5 AI Guardrails and WhatsApp. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
 source: "CISA"
 sourceUrl: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
 draft: false
@@ -33,8 +33,11 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 
 **Update, 10 December 2026 (evening):** the 10 December release was re-issued at 20:48 UTC at **1,825** entries. The new row is Microsoft IIS CVE-2026-105519, due 13 December.
 
-Dedicated Signals now filed from this same gap (updated through **10 December**):
+**Update, 11 December 2026:** re-checked against catalog **2026.12.11** (released 11 December 2026, 20:18 UTC, **1,826** entries). The single 11 December addition is Vite CVE-2026-140097, due 14 December, forensic triage Yes.
 
+Dedicated Signals now filed from this same gap (updated through **11 December**):
+
+- [Vite dev server RCE, CVE-2026-140097](/signals/vite-dev-server-rce-cve-2026-140097) (KEV 11 December)
 - [Microsoft IIS path equivalence, CVE-2026-105519](/signals/microsoft-iis-path-equivalence-out-of-band-exploited-kev-cve-2026-105519) (KEV 10 December)
 - [JetBrains TeamCity agent takeover, CVE-2026-136858](/signals/jetbrains-teamcity-agent-registration-auth-bypass-cve-2026-136858) (KEV 10 December)
 - [FortiManager and FortiAnalyzer auth bypass, CVE-2026-147577](/signals/fortinet-fortimanager-fortianalyzer-auth-bypass-exploited-cve-2026-147577) (KEV 10 December)
@@ -63,6 +66,14 @@ Dedicated Signals now filed from this same gap (updated through **10 December**)
 - [Vates Xen Orchestra auth bypass, CVE-2026-133469](/signals/vates-xen-orchestra-auth-bypass-cve-2026-133469) (KEV 25 November)
 - [VMware vCenter CVE-2026-123890 vs VMSA-2026-0011 (CVE-2026-123903)](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 20 November context)
 - [Java4Shell, CVE-2026-114938](/signals/java4shell-openjdk-base64-cve-2026-114938) is the 17 November CISA *alert*. It is not a row in the KEV JSON.
+
+## 11 December: one addition
+
+From [CISA's alert](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog) and the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.11.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-140097 | Vite, improper encoding or escaping of output. Due 14 December. Forensic triage Yes. [Dedicated Signal](/signals/vite-dev-server-rce-cve-2026-140097) |
 
 ## 10 December: four additions
 
@@ -249,7 +260,8 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 
 ## Sources
 
-- [CISA KEV JSON feed, catalog 2026.12.10](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
+- [CISA KEV JSON feed, catalog 2026.12.11](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
+- [CISA: one KEV addition, 11 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog)
 - [CISA: six KEV additions, 9 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog)
 - [CISA: one KEV addition, 7 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog)
 - [CISA: three KEV additions, 4 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog)

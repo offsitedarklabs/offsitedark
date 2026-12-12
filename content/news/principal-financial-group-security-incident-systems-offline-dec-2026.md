@@ -5,13 +5,15 @@ date: 2026-12-04
 type: news
 category: news
 tags: [principal-financial, insurance, finance, breach, incident, outage, us]
-excerpt: "Principal Financial Group says it found suspicious activity late on 2 December 2026 and took all systems offline. Its website, portals, app and call centers were down for days. Principal says it contained the activity and found no impact to customer data or accounts so far. Attack type and entry point not disclosed. No CVE. Not in CISA KEV."
+excerpt: "Principal Financial Group says it found suspicious activity late on 2 December 2026 and took all systems offline. Its website, portals, app and call centers were down for days. Principal first said it found no impact to customer data or accounts; on 11 December it said the investigation into what information was involved is still ongoing, and retirement account transactions are still not processing. Attack type and entry point not disclosed. No CVE. Not in CISA KEV."
 source: "Principal Financial Group"
 sourceUrl: "https://www.principal.com"
 draft: false
 ---
 
 ## Summary
+
+**Update, 11 December 2026:** Principal's [service update page](https://www.principal.com/service-update) (last updated 11 December) and a [letter from CEO Deanna Strable](https://www.principal.com/letter-from-our-ceo) add detail. Principal says it began containment within minutes of spotting the activity late on 2 December, taking certain back-end systems offline, and took customer-facing systems offline on 3 December. Its investigation "into the nature and scope of this incident, including what information was involved, remains ongoing," and it says it will contact individuals if personal information was affected. That is less definite than the earlier "no impact found so far" line. Retirement savings remain invested and core trading and asset management run, but retirement account transactions still cannot be processed. Automated electronic payments for pension and annuity have been restored and insurance claims are being paid, some with delays. The Record reports that payments by physical check are delayed and that customers filed a class action on 9 December. Principal still names no attack type or attacker and gives no restoration date.
 
 Principal Financial Group, a US retirement, insurance and investment company, now says a **security incident** caused the outage that has kept its public systems down since the first week of December 2026. The company's homepage notice, read on **6 December 2026**, says it identified **suspicious activity late on 2 December**, took **all systems offline** as a protective measure, contained the activity and is monitoring.
 
@@ -25,7 +27,7 @@ Principal says its investigation **has not found any impact to customer data or 
 | Detection time | Stated by Principal | Late on 2 December 2026 |
 | Response | Stated by Principal | All systems taken offline, activity "mitigated" and contained, monitoring continues |
 | Customer impact | Outage confirmed | Website, online portals, mobile app and call centers, per BleepingComputer; a "system disruption" notice was reported by local TV station KCCI on 4 December without naming a cause |
-| Customer data or accounts | No impact found so far, per Principal | Not independently verified |
+| Customer data or accounts | Under investigation | Principal earlier said no impact found; on 11 December it said what information was involved is still being determined |
 | Attack type and entry point | Not disclosed | No ransomware, malware or vulnerability named |
 | Attribution or claim | None seen | No leak-site or group claim in the sources checked |
 | Size of customer base | About 83 million customers worldwide | Figure as reported by BleepingComputer, not from Principal's notice |
@@ -45,6 +47,9 @@ Principal handles workplace retirement plans, so a multi-day total outage hits p
 ## Sources
 
 - [Principal Financial Group homepage notice (read 6 December 2026)](https://www.principal.com)
+- [Principal: system disruption customer updates (last updated 11 December 2026)](https://www.principal.com/service-update)
+- [Principal: letter from CEO Deanna Strable (11 December 2026)](https://www.principal.com/letter-from-our-ceo)
+- [The Record: Cyberattack on Principal bars millions from accessing retirement accounts (11 December 2026)](https://therecord.media/principal-investments-cyberattack-disruption-for-customers)
 - [BleepingComputer: Principal Financial Group hit by cyberattack, takes systems offline (6 December 2026)](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/)
 - [KCCI: Principal Financial Group reports technology disruptions in Des Moines (4 December 2026)](https://www.kcci.com/article/principal-financial-group-reports-technology-disruptions-in-des-moines/74614940)
 - [CISA Known Exploited Vulnerabilities JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
