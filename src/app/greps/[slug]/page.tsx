@@ -13,6 +13,8 @@ export async function generateStaticParams() {
   return getGrepPosts().map((p) => ({ slug: p.slug }));
 }
 
+export const dynamicParams = false;
+
 export default async function GrepPostPage({
   params,
 }: {

@@ -10,13 +10,23 @@ import {
 } from "@/lib/search-index";
 
 interface SiteSearchProps {
-  items: SearchItem[];
   className?: string;
   inputId?: string;
 }
 
+let indexPromise: Promise<SearchItem[]> | null = null;
+
+function loadSearchIndex() {
+  indexPromise ??= fetch("/search-index.json")
+    .then((r) => (r.ok ? r.json() : []))
+    .catch(() => {
+      indexPromise = null;
+      return [];
+    });
+  return indexPromise;
+}
+
 export function SiteSearch({
-  items,
   className = "",
   inputId = "site-search-input",
 }: SiteSearchProps) {
@@ -27,6 +37,11 @@ export function SiteSearch({
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
+  const [items, setItems] = useState<SearchItem[]>([]);
+
+  const ensureIndex = () => {
+    void loadSearchIndex().then(setItems);
+  };
 
   const results = filterSearchIndex(items, query);
   const showResults = open && query.trim().length > 0;
@@ -108,8 +123,12 @@ export function SiteSearch({
           setQuery(event.target.value);
           setActiveIndex(0);
           setOpen(true);
+          ensureIndex();
         }}
-        onFocus={() => setOpen(true)}
+        onFocus={() => {
+          setOpen(true);
+          ensureIndex();
+        }}
         onKeyDown={handleKeyDown}
         placeholder="Search signals, tools, research, CVE…"
         className="ledger-search"

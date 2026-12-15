@@ -9,7 +9,6 @@ import { SiteSearch } from "@/components/site-search";
 import { PROJECTS, SITE } from "@/lib/constants";
 import { getLatestNews, getLatestResearch } from "@/lib/content";
 import { getFeaturedNewsSignal } from "@/lib/featured-signal";
-import { buildSearchIndex } from "@/lib/build-search-index";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
@@ -23,7 +22,6 @@ export default function HomePage() {
   const ledger = getLatestNews(9)
     .filter((post) => post.slug !== featured?.slug)
     .slice(0, 8);
-  const searchIndex = buildSearchIndex();
 
   return (
     <div>
@@ -55,7 +53,6 @@ export default function HomePage() {
             machine.
           </p>
           <SiteSearch
-            items={searchIndex}
             inputId="site-search-input"
             className="site-search--hero mt-8 max-w-xl md:max-w-2xl"
           />

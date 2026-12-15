@@ -1,0 +1,72 @@
+"use client";
+
+import Link from "next/link";
+import { useSearchParams } from "next/navigation";
+
+import { EntryRow } from "@/components/entry-row";
+import { SlashMark } from "@/components/slash-mark";
+import {
+  RESEARCH_CATEGORIES,
+  parseResearchCategory,
+  type ResearchCategory,
+} from "@/lib/constants";
+import type { EntryRowData } from "@/lib/post";
+
+type ResearchDirectoryPost = Extract<EntryRowData, { type: "research" }>;
+
+export function ResearchDirectory({
+  posts,
+  active,
+}: {
+  posts: ResearchDirectoryPost[];
+  active?: ResearchCategory | null;
+}) {
+  const filtered = active
+    ? posts.filter((p) => p.category === active)
+    : posts;
+
+  return (
+    <div className="grid min-w-0 md:grid-cols-[220px_1fr]">
+      <aside className="cell flex min-w-0 items-start gap-4 border-l-0 border-t-0 p-6">
+        <p className="vertical-label shrink-0 text-red">Directory</p>
+        <nav className="min-w-0 flex-1 flex flex-row flex-wrap gap-x-4 gap-y-1 md:flex-col md:gap-1">
+          <Link
+            href="/research"
+            className={`inline-flex min-h-[36px] items-center font-mono text-xs uppercase md:min-h-0 ${!active ? "text-red" : "text-gray hover:text-white"}`}
+          >
+            / all
+          </Link>
+          {RESEARCH_CATEGORIES.map((cat) => (
+            <Link
+              key={cat}
+              href={`/research?category=${cat}`}
+              className={`inline-flex min-h-[36px] items-center font-mono text-xs uppercase md:min-h-0 ${active === cat ? "text-red" : "text-gray hover:text-white"}`}
+            >
+              {`/ ${cat}`}
+            </Link>
+          ))}
+        </nav>
+      </aside>
+
+      <div className="cell min-w-0 border-r-0 border-t-0">
+        <SlashMark rows={2} className="px-4 pt-4" />
+        <p className="meta px-4 py-4 md:px-8">{filtered.length} entries</p>
+        {filtered.map((post) => (
+          <EntryRow key={post.slug} post={post} />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export function ResearchDirectoryFromUrl({
+  posts,
+}: {
+  posts: ResearchDirectoryPost[];
+}) {
+  const searchParams = useSearchParams();
+  const active = parseResearchCategory(
+    searchParams.get("category") ?? undefined,
+  );
+  return <ResearchDirectory posts={posts} active={active} />;
+}

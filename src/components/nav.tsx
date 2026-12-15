@@ -2,7 +2,6 @@ import Link from "next/link";
 
 import { NavScroll } from "@/components/nav-scroll";
 import { SiteSearch } from "@/components/site-search";
-import { buildSearchIndex } from "@/lib/build-search-index";
 import { NAV, SITE } from "@/lib/constants";
 
 // Was: text-[0.65rem] tracking-widest, no vertical padding.
@@ -12,8 +11,6 @@ const NAV_LINK_CLASS =
   "py-2 font-mono text-sm leading-5 uppercase tracking-[0.12em] text-gray hover:text-red md:text-[0.8125rem] md:tracking-widest xl:text-sm xl:tracking-[0.12em]";
 
 export function Nav() {
-  const searchIndex = buildSearchIndex();
-
   return (
     <header className="site-header sticky top-0 z-40 border border-red px-4 py-4 md:px-8 md:py-6">
       <NavScroll />
@@ -50,7 +47,6 @@ export function Nav() {
         </nav>
 
         <SiteSearch
-          items={searchIndex}
           inputId="header-search-input"
           className="site-search--header order-3 w-full min-w-0 basis-full lg:order-2 lg:w-auto lg:max-w-lg lg:basis-auto lg:flex-1 xl:max-w-xl"
         />
