@@ -19,7 +19,7 @@ export function ResearchDirectory({
   active,
 }: {
   posts: ResearchDirectoryPost[];
-  active?: ResearchCategory | null;
+  active?: ResearchCategory;
 }) {
   const filtered = active
     ? posts.filter((p) => p.category === active)

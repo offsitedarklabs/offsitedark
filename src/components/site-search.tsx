@@ -18,7 +18,10 @@ let indexPromise: Promise<SearchItem[]> | null = null;
 
 function loadSearchIndex() {
   indexPromise ??= fetch("/search-index.json")
-    .then((r) => (r.ok ? r.json() : []))
+    .then((r) => {
+      if (!r.ok) throw new Error(`search-index ${r.status}`);
+      return r.json() as Promise<SearchItem[]>;
+    })
     .catch(() => {
       indexPromise = null;
       return [];
