@@ -13,6 +13,8 @@ export async function generateStaticParams() {
   return getAllToolSlugs().map((slug) => ({ slug }));
 }
 
+export const dynamicParams = false;
+
 export default async function ToolDetailPage({
   params,
 }: {

@@ -1,6 +1,8 @@
 import { getAllPosts } from "@/lib/content";
 import { SITE } from "@/lib/constants";
 
+export const dynamic = "force-static";
+
 function escapeXml(value: string): string {
   return value
     .replaceAll("&", "&amp;")
