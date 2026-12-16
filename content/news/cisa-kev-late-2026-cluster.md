@@ -5,7 +5,7 @@ date: 2026-11-25
 type: news
 category: news
 tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix, cisco, f5]
-excerpt: "Catalog 2026.12.11 (1,826 entries) adds Vite CVE-2026-140097 on 11 December, due 14 December. On 10 December: JetBrains TeamCity CVE-2026-136858, FortiManager/FortiAnalyzer CVE-2026-147577 and Microsoft IIS CVE-2026-105519, due 13 December, and PAN-OS CVE-2026-0342, due 24 December. On 9 December: NemesIIS CVE-2026-142748, F5 BIG-IP APM, Cisco Secure Email Gateway, Linux kernel CVE-2026-52910, F5 AI Guardrails and WhatsApp. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
+excerpt: "Catalog 2026.12.15 (1,828 entries) adds VMware vCenter CVE-2026-123903 and ONLYOFFICE Workspace CVE-2026-142119 on 15 December, both due 18 December. Catalog 2026.12.11 (1,826 entries) adds Vite CVE-2026-140097 on 11 December, due 14 December. On 10 December: JetBrains TeamCity CVE-2026-136858, FortiManager/FortiAnalyzer CVE-2026-147577 and Microsoft IIS CVE-2026-105519, due 13 December, and PAN-OS CVE-2026-0342, due 24 December. On 9 December: NemesIIS CVE-2026-142748, F5 BIG-IP APM, Cisco Secure Email Gateway, Linux kernel CVE-2026-52910, F5 AI Guardrails and WhatsApp. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
 source: "CISA"
 sourceUrl: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
 draft: false
@@ -35,8 +35,12 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 
 **Update, 11 December 2026:** re-checked against catalog **2026.12.11** (released 11 December 2026, 20:18 UTC, **1,826** entries). The single 11 December addition is Vite CVE-2026-140097, due 14 December, forensic triage Yes.
 
-Dedicated Signals now filed from this same gap (updated through **11 December**):
+**Update, 16 December 2026:** re-checked against catalog **2026.12.15** (released 15 December 2026, 17:48 UTC, **1,828** entries). The two 15 December additions are below. Both are due 18 December, forensic triage Yes.
 
+Dedicated Signals now filed from this same gap (updated through **15 December**):
+
+- [vCenter vmdir auth bypass, CVE-2026-123903](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 15 December)
+- [ONLYOFFICE Workspace ViewState RCE, CVE-2026-142119](/signals/onlyoffice-workspace-viewstate-rce-token-forgery-cve-2026-142119) (KEV 15 December)
 - [Vite dev server RCE, CVE-2026-140097](/signals/vite-dev-server-rce-cve-2026-140097) (KEV 11 December)
 - [Microsoft IIS path equivalence, CVE-2026-105519](/signals/microsoft-iis-path-equivalence-out-of-band-exploited-kev-cve-2026-105519) (KEV 10 December)
 - [JetBrains TeamCity agent takeover, CVE-2026-136858](/signals/jetbrains-teamcity-agent-registration-auth-bypass-cve-2026-136858) (KEV 10 December)
@@ -66,6 +70,15 @@ Dedicated Signals now filed from this same gap (updated through **11 December**)
 - [Vates Xen Orchestra auth bypass, CVE-2026-133469](/signals/vates-xen-orchestra-auth-bypass-cve-2026-133469) (KEV 25 November)
 - [VMware vCenter CVE-2026-123890 vs VMSA-2026-0011 (CVE-2026-123903)](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 20 November context)
 - [Java4Shell, CVE-2026-114938](/signals/java4shell-openjdk-base64-cve-2026-114938) is the 17 November CISA *alert*. It is not a row in the KEV JSON.
+
+## 15 December: two additions
+
+From [CISA's alert](https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog) and the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.15.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-123903 | Broadcom VMware vCenter Server, improper authentication. Due 18 December. Forensic triage Yes. [Dedicated Signal](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) |
+| CVE-2026-142119 | ONLYOFFICE Workspace, insufficient verification of data authenticity. Due 18 December. Forensic triage Yes. [Dedicated Signal](/signals/onlyoffice-workspace-viewstate-rce-token-forgery-cve-2026-142119) |
 
 ## 11 December: one addition
 
@@ -275,3 +288,4 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 - [FastUnlock](https://git.projectnightcrawler.dev/NightmareEclipse/FastUnlock)
 - [SignDrop](https://git.projectnightcrawler.dev/NightmareEclipse/SignDrop)
 - [BigDiskBuster](https://git.projectnightcrawler.dev/NightmareEclipse/BigDiskBuster)
+- [CISA: two KEV additions, 15 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog)
