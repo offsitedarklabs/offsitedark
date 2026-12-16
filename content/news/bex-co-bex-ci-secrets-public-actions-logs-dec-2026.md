@@ -44,6 +44,8 @@ Socket adds that at 09:26 UTC the operator first committed a harmless text file 
 4. Review direct pushes to default branches and short-lived branches created by GitHub Apps.
 5. Block or alert on `109.238.87[.]4`.
 
+Related: the [Redis CI compromise](/signals/redis-ci-engineer-github-accounts-secret-dumping-workflows-dec-2026) a day earlier used payloads with the same job names and log markers, per StepSecurity. That is a shared template, not proof of the same operator.
+
 ## Sources
 
 - [StepSecurity: bex-co/bex Compromised, CI Secrets Exfiltrated Through Public GitHub Actions Logs (15 December 2026)](https://www.stepsecurity.io/blog/bex-co-bex-compromise)
