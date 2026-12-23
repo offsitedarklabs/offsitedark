@@ -5,7 +5,7 @@ date: 2026-11-25
 type: news
 category: news
 tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix, cisco, f5]
-excerpt: "Catalog 2026.12.11 (1,826 entries) adds Vite CVE-2026-140097 on 11 December, due 14 December. On 10 December: JetBrains TeamCity CVE-2026-136858, FortiManager/FortiAnalyzer CVE-2026-147577 and Microsoft IIS CVE-2026-105519, due 13 December, and PAN-OS CVE-2026-0342, due 24 December. On 9 December: NemesIIS CVE-2026-142748, F5 BIG-IP APM, Cisco Secure Email Gateway, Linux kernel CVE-2026-52910, F5 AI Guardrails and WhatsApp. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
+excerpt: "Catalog 2026.12.22 (1,863 entries) adds ServiceNow AI Platform CVE-2026-138442 and Apple iOS and iPadOS CVE-2026-145459 on 22 December, due 25 December. On 18 December: two Acronis Backup and eight Mitel MiCollab entries. On 17 December: Barracuda ESG, Drupal core and PingAM. On 16 December: 22 entries including Cisco ASA/FTD, FortiWeb, Veeam Service Provider Console and Next.js. On 15 December: ONLYOFFICE Workspace and VMware vCenter CVE-2026-123903."
 source: "CISA"
 sourceUrl: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
 draft: false
@@ -34,6 +34,8 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 **Update, 10 December 2026 (evening):** the 10 December release was re-issued at 20:48 UTC at **1,825** entries. The new row is Microsoft IIS CVE-2026-105519, due 13 December.
 
 **Update, 11 December 2026:** re-checked against catalog **2026.12.11** (released 11 December 2026, 20:18 UTC, **1,826** entries). The single 11 December addition is Vite CVE-2026-140097, due 14 December, forensic triage Yes.
+
+**Update, 23 December 2026:** re-checked against catalog **2026.12.22** (released 22 December 2026, 17:44 UTC, **1,863** entries). No entries carry a dateAdded of 12 to 14 December or 19 to 21 December. The 15, 16, 17, 18 and 22 December additions (39 entries) are added below. The 16 December alert added 22 entries, 15 of them previously identified by Italy's CSIRT as targeted in campaigns using AI agents, as reported by Eclypsium's December InfraTrust report via BleepingComputer.
 
 Dedicated Signals now filed from this same gap (updated through **11 December**):
 
@@ -66,6 +68,80 @@ Dedicated Signals now filed from this same gap (updated through **11 December**)
 - [Vates Xen Orchestra auth bypass, CVE-2026-133469](/signals/vates-xen-orchestra-auth-bypass-cve-2026-133469) (KEV 25 November)
 - [VMware vCenter CVE-2026-123890 vs VMSA-2026-0011 (CVE-2026-123903)](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 20 November context)
 - [Java4Shell, CVE-2026-114938](/signals/java4shell-openjdk-base64-cve-2026-114938) is the 17 November CISA *alert*. It is not a row in the KEV JSON.
+
+## 22 December: two additions
+
+From the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.22.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-138442 | ServiceNow AI Platform Unsafe Reflection Vulnerability. Due 25 December. Forensic triage Yes. [Dedicated Signal](/signals/servicenow-ai-platform-sandbox-escape-rce-cve-2026-138442) |
+| CVE-2026-145459 | Apple iOS and iPadOS SQL Injection Vulnerability. Due 25 December. Forensic triage Yes. [Dedicated Signal](/signals/apple-ios-mobilebackup-zero-day-targeted-attacks-cve-2026-145459) |
+
+## 18 December: ten additions
+
+From the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.22.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-146857 | Mitel MiCollab SQL Injection Vulnerability. Due 21 December. Forensic triage Yes. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+| CVE-2026-146859 | Mitel MiCollab OS Command Injection Vulnerability. Due 21 December. Forensic triage Yes. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+| CVE-2026-146868 | Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability. Due 21 December. Forensic triage Yes. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+| CVE-2026-146879 | Mitel MiCollab Use of Hard-coded Credentials Vulnerability. Due 21 December. Forensic triage No. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+| CVE-2026-146888 | Mitel MiCollab OS Command Injection Vulnerability. Due 21 December. Forensic triage Yes. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+| CVE-2026-152070 | Acronis Backup Improper Authorization Vulnerability. Due 1 January 2027. Forensic triage No. [Dedicated Signal](/signals/acronis-backup-cpanel-plugin-exploited-privesc-cve-2026-152070-152079) |
+| CVE-2026-152079 | Acronis Backup OS Command Injection Vulnerability. Due 1 January 2027. Forensic triage No. [Dedicated Signal](/signals/acronis-backup-cpanel-plugin-exploited-privesc-cve-2026-152070-152079) |
+| CVE-2026-155111 | Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability. Due 21 December. Forensic triage Yes. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+| CVE-2026-155112 | Mitel MiCollab OS Command Injection Vulnerability. Due 21 December. Forensic triage Yes. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+| CVE-2026-155117 | Mitel MiCollab Untrusted Search Path Vulnerability. Due 21 December. Forensic triage Yes. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+
+## 17 December: three additions
+
+From the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.22.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-133146 | Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability. Due 20 December. Forensic triage Yes. |
+| CVE-2026-151754 | Barracuda Email Security Gateway OS Command Injection Vulnerability. Due 20 December. Forensic triage Yes. |
+| CVE-2026-154269 | Drupal Core Missing Authorization Vulnerability. Due 20 December. Forensic triage No. |
+
+## 16 December: twenty-two additions
+
+From the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.22.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2022-0342 | Zyxel Multiple Firewalls Improper Authentication Vulnerability. Due 19 December. Forensic triage Yes. |
+| CVE-2022-26771 | Apple Multiple Products Out-of-Bounds Write Vulnerability. Due 19 December. Forensic triage Yes. |
+| CVE-2022-32793 | Apple Multiple Products Out-of-Bounds Write Vulnerability. Due 19 December. Forensic triage No. |
+| CVE-2023-45648 | Apache Tomcat Improper Input Validation Vulnerability. Due 19 December. Forensic triage No. |
+| CVE-2024-25608 | Liferay Portal and DXP Open Redirect Vulnerability. Due 30 December. Forensic triage No. |
+| CVE-2024-3157 | Google Chromium Out-of-Bounds Write Vulnerability. Due 30 December. Forensic triage No. |
+| CVE-2024-37152 | Argo Project Argo CD Improper Authentication Vulnerability. Due 19 December. Forensic triage No. |
+| CVE-2024-38474 | Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability. Due 19 December. Forensic triage Yes. |
+| CVE-2025-29927 | Vercel Next.js Improper Authorization Vulnerability. Due 19 December. Forensic triage Yes. [Dedicated Signal](/signals/nextjs-middleware-auth-bypass-cve-2025-29927) |
+| CVE-2025-4123 | Grafana Cross-Site Scripting and Open Redirect Vulnerability. Due 30 December. Forensic triage No. |
+| CVE-2025-4388 | Liferay Portal and DXP Cross-Site Scripting Vulnerability. Due 19 December. Forensic triage No. |
+| CVE-2025-4576 | Liferay Portal and DXP Cross-Site Scripting Vulnerability. Due 19 December. Forensic triage No. |
+| CVE-2025-46337 | ADOdb SQL Injection Vulnerability. Due 19 December. Forensic triage Yes. |
+| CVE-2025-54249 | Adobe Experience Manager Server-Side Request Forgery Vulnerability. Due 30 December. Forensic triage No. |
+| CVE-2026-120017 | SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability. Due 19 December. Forensic triage Yes. |
+| CVE-2026-131524 | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability. Due 19 December. Forensic triage Yes. |
+| CVE-2026-142383 | Fortinet FortiWeb Path Traversal Vulnerability. Due 19 December. Forensic triage Yes. |
+| CVE-2026-145705 | Microsoft Windows Out-of-bounds Read Vulnerability. Due 19 December. Forensic triage No. [Dedicated Signal](/signals/microsoft-httpsys-iis2bleed-http2-range-over-read-cve-2026-145705) |
+| CVE-2026-41225 | F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability. Due 19 December. Forensic triage Yes. |
+| CVE-2026-58072 | Veeam Service Provider Console Path Traversal Vulnerability. Due 19 December. Forensic triage Yes. [Dedicated Signal](/signals/veeam-service-provider-console-exploited-cve-2026-58073-58072) |
+| CVE-2026-58073 | Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability. Due 19 December. Forensic triage Yes. [Dedicated Signal](/signals/veeam-service-provider-console-exploited-cve-2026-58073-58072) |
+| CVE-2026-86934 | Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability. Due 19 December. Forensic triage Yes. |
+
+## 15 December: two additions
+
+From the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.22.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-123903 | Broadcom VMware vCenter Server Improper Authentication Vulnerability. Due 18 December. Forensic triage Yes. [Dedicated Signal](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) |
+| CVE-2026-142119 | ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability. Due 18 December. Forensic triage Yes. [Dedicated Signal](/signals/onlyoffice-workspace-viewstate-rce-token-forgery-cve-2026-142119) |
 
 ## 11 December: one addition
 
@@ -260,6 +336,7 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 
 ## Sources
 
+- [CISA KEV JSON feed, catalog 2026.12.22](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
 - [CISA KEV JSON feed, catalog 2026.12.11](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
 - [CISA: one KEV addition, 11 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog)
 - [CISA: six KEV additions, 9 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog)
