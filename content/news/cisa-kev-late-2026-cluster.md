@@ -5,7 +5,7 @@ date: 2026-11-25
 type: news
 category: news
 tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix, cisco, f5]
-excerpt: "Catalog 2026.12.11 (1,826 entries) adds Vite CVE-2026-140097 on 11 December, due 14 December. On 10 December: JetBrains TeamCity CVE-2026-136858, FortiManager/FortiAnalyzer CVE-2026-147577 and Microsoft IIS CVE-2026-105519, due 13 December, and PAN-OS CVE-2026-0342, due 24 December. On 9 December: NemesIIS CVE-2026-142748, F5 BIG-IP APM, Cisco Secure Email Gateway, Linux kernel CVE-2026-52910, F5 AI Guardrails and WhatsApp. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
+excerpt: "Catalog 2026.12.23 (1,867 entries) adds Quantum CatDV Server CVE-2026-156441 and CVE-2026-156442 plus Six Apart Movable Type CVE-2026-125615 and CVE-2026-144980 on 23 December, all due 26 December. Earlier December additions include Vite CVE-2026-140097 on 11 December. On 10 December: JetBrains TeamCity CVE-2026-136858, FortiManager/FortiAnalyzer CVE-2026-147577 and Microsoft IIS CVE-2026-105519, due 13 December, and PAN-OS CVE-2026-0342, due 24 December. On 9 December: NemesIIS CVE-2026-142748, F5 BIG-IP APM, Cisco Secure Email Gateway, Linux kernel CVE-2026-52910, F5 AI Guardrails and WhatsApp. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
 source: "CISA"
 sourceUrl: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
 draft: false
@@ -35,7 +35,13 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 
 **Update, 11 December 2026:** re-checked against catalog **2026.12.11** (released 11 December 2026, 20:18 UTC, **1,826** entries). The single 11 December addition is Vite CVE-2026-140097, due 14 December, forensic triage Yes.
 
-Dedicated Signals now filed from this same gap (updated through **11 December**):
+**Update, 23 December 2026:** re-checked against catalog **2026.12.23** (released 23 December 2026, 17:48 UTC, **1,867** entries). Four additions dated 23 December (Quantum CatDV Server CVE-2026-156441 and CVE-2026-156442; Six Apart Movable Type CVE-2026-125615 and CVE-2026-144980) are added below, all with BOD 26-04 due date 26 December.
+
+Dedicated Signals now filed from this same gap (updated through **23 December**):
+
+- [Quantum CatDV Server zero-day chain, CVE-2026-156441 and CVE-2026-156442](/signals/quantum-catdv-server-zero-day-admin-takeover-kev-cve-2026-156441) (KEV 23 December)
+- [Six Apart Movable Type Data API flaw and Perl RCE, CVE-2026-144980](/signals/movable-type-data-api-kev-listing-framework-rce-cve-2026-144980) (KEV 23 December)
+- [Six Apart Movable Type mt-wizard.cgi RCE, CVE-2026-125615](/signals/movable-type-mt-wizard-rce-cve-2026-125615) (KEV 23 December)
 
 - [Vite dev server RCE, CVE-2026-140097](/signals/vite-dev-server-rce-cve-2026-140097) (KEV 11 December)
 - [Microsoft IIS path equivalence, CVE-2026-105519](/signals/microsoft-iis-path-equivalence-out-of-band-exploited-kev-cve-2026-105519) (KEV 10 December)
@@ -66,6 +72,17 @@ Dedicated Signals now filed from this same gap (updated through **11 December**)
 - [Vates Xen Orchestra auth bypass, CVE-2026-133469](/signals/vates-xen-orchestra-auth-bypass-cve-2026-133469) (KEV 25 November)
 - [VMware vCenter CVE-2026-123890 vs VMSA-2026-0011 (CVE-2026-123903)](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 20 November context)
 - [Java4Shell, CVE-2026-114938](/signals/java4shell-openjdk-base64-cve-2026-114938) is the 17 November CISA *alert*. It is not a row in the KEV JSON.
+
+## 23 December: four additions
+
+From [CISA's alert](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog) and the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.23.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-156441 | Quantum CatDV Server, missing authentication for critical function. Due 26 December. [Dedicated Signal](/signals/quantum-catdv-server-zero-day-admin-takeover-kev-cve-2026-156441) |
+| CVE-2026-156442 | Quantum CatDV Server, SQL injection. Due 26 December. [Dedicated Signal](/signals/quantum-catdv-server-zero-day-admin-takeover-kev-cve-2026-156441) |
+| CVE-2026-125615 | Six Apart Movable Type, OS command injection in mt-wizard.cgi. Due 26 December. [Dedicated Signal](/signals/movable-type-mt-wizard-rce-cve-2026-125615) |
+| CVE-2026-144980 | Six Apart Movable Type, observable discrepancy in Data API. Due 26 December. [Dedicated Signal](/signals/movable-type-data-api-kev-listing-framework-rce-cve-2026-144980) |
 
 ## 11 December: one addition
 
@@ -275,3 +292,4 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 - [FastUnlock](https://git.projectnightcrawler.dev/NightmareEclipse/FastUnlock)
 - [SignDrop](https://git.projectnightcrawler.dev/NightmareEclipse/SignDrop)
 - [BigDiskBuster](https://git.projectnightcrawler.dev/NightmareEclipse/BigDiskBuster)
+- [CISA alert: 23 December 2026 (four additions)](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
