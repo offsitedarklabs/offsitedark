@@ -5,13 +5,17 @@ date: 2026-12-26
 type: news
 category: news
 tags: [blackboard, anthology, lms, education, outage, security-incident]
-excerpt: "Blackboard took its LMS offline on 26 December 2026 while investigating a security incident. Blackboard believes an isolated subset of customers is impacted and expects at least 24 more hours of downtime as of its 15:24 CST update. No data exposure has been confirmed."
+excerpt: "Blackboard took its LMS offline on 26 December 2026 over a security incident. On 27 December it said attackers reached a limited number of customer LMS environments through a single sign-on configuration issue, that some of those institutions' data may have been affected, and that it rotated exposed credentials. Restoration began 27 December. No CVE."
 source: "Blackboard"
 sourceUrl: "https://status.blackboard.com/incidents/c35ypdd8l8zq"
 draft: false
 ---
 
 ## Summary
+
+**Update, 28 December 2026 (service restoration):** At 07:35 CST, Blackboard said on its [status page](https://status.blackboard.com/incidents/c35ypdd8l8zq) that all Blackboard LMS instances had been restored except for the small number of customers affected by and notified about the security incident. Institutions still having SSO problems should follow Blackboard's instructions for updating SAML and contact support. Blackboard requires the identity provider to sign both the SAML response and the SAML assertion.
+
+**Update, 28 December 2026:** In a letter on its [outage updates page](https://www.blackboard.com/outage-updates) (last updated 27 December, 17:30 CST), Blackboard said it found unauthorized access to a limited number of customer LMS environments through a configuration issue in single sign-on (SSO). It has contacted the institutions it believes were directly impacted, says data of a limited number of institutions may have been affected, and says no unauthorized data access happened outside them. It rotated credentials it identified as potentially exposed, changed its sign-in process and hired a forensics firm. Restoration began for most customers, with service expected back over 24 to 36 hours; some customers must change their configuration before access returns. Blackboard has not named an attacker or said what data was involved. Status: **Actively Exploited** (confirmed unauthorized access).
 
 **Blackboard** took its learning management system offline as a precaution on **26 December 2026 at 03:47 CST** (09:47 UTC) while it investigates a security incident. The incident is still marked as under investigation. Status: **Disclosed**. No CVE has been associated with the incident.
 
@@ -32,11 +36,13 @@ At 15:48 CST, Blackboard added the regional components to its status page. It sa
 
 1. Follow the [Blackboard status page](https://status.blackboard.com/incidents/c35ypdd8l8zq) for restoration updates.
 2. Tell students and staff which alternate channels to use for course materials, assignments and exams.
-3. Watch for direct notices from Blackboard about affected customer information.
+3. Watch for direct notices from Blackboard about affected customer information, and complete any SSO configuration change Blackboard asks for before access is restored.
 4. Preserve your institution's identity provider logs for Blackboard sign-ins in case Blackboard later provides indicators to check.
 
 ## Sources
 
 - [Blackboard status: Blackboard LMS Service Interruption - Global](https://status.blackboard.com/incidents/c35ypdd8l8zq)
+- [Blackboard LMS outage updates and CEO letter](https://www.blackboard.com/outage-updates)
+- [SecurityWeek: Blackboard breach triggers global learning platform outage](https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/)
 - [Blackboard status API: incident record](https://status.blackboard.com/api/v2/incidents/c35ypdd8l8zq.json)
 - [The Next Web: Blackboard goes offline worldwide over a security incident](https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams)
