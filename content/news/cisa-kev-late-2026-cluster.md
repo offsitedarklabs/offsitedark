@@ -35,6 +35,10 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 
 **Update, 11 December 2026:** re-checked against catalog **2026.12.11** (released 11 December 2026, 20:18 UTC, **1,826** entries). The single 11 December addition is Vite CVE-2026-140097, due 14 December, forensic triage Yes.
 
+**Update, 16 December 2026:** re-checked against catalog **2026.12.15** (released 15 December 2026, 17:48 UTC, **1,828** entries). The two 15 December additions are below. Both are due 18 December, forensic triage Yes.
+
+**Update, 16 December 2026 (evening):** re-checked against catalog **2026.12.16** (released 16 December 2026, 20:17 UTC, **1,850** entries). The 22 additions dated 16 December are below.
+
 **Update, 23 December 2026:** re-checked against catalog **2026.12.23** (released 23 December 2026, 17:48 UTC, **1,867** entries). Four additions dated 23 December (Quantum CatDV Server CVE-2026-156441 and CVE-2026-156442; Six Apart Movable Type CVE-2026-125615 and CVE-2026-144980) are added below, all with BOD 26-04 due date 26 December.
 
 Dedicated Signals now filed from this same gap (updated through **23 December**):
@@ -42,7 +46,14 @@ Dedicated Signals now filed from this same gap (updated through **23 December**)
 - [Quantum CatDV Server zero-day chain, CVE-2026-156441 and CVE-2026-156442](/signals/quantum-catdv-server-zero-day-admin-takeover-kev-cve-2026-156441) (KEV 23 December)
 - [Six Apart Movable Type Data API flaw and Perl RCE, CVE-2026-144980](/signals/movable-type-data-api-kev-listing-framework-rce-cve-2026-144980) (KEV 23 December)
 - [Six Apart Movable Type mt-wizard.cgi RCE, CVE-2026-125615](/signals/movable-type-mt-wizard-rce-cve-2026-125615) (KEV 23 December)
-
+- [Cisco ASA and FTD VPN web server RCE, CVE-2026-131524](/signals/cisco-asa-ftd-vpn-web-server-rce-exploited-cve-2026-131524) (KEV 16 December)
+- [FortiWeb GUI path traversal auth bypass, CVE-2026-142383](/signals/fortinet-fortiweb-gui-path-traversal-auth-bypass-exploited-cve-2026-142383) (KEV 16 December)
+- [SAP NetWeaver AS ABAP SAML authentication bypass, CVE-2026-120017](/signals/sap-netweaver-abap-saml-auth-bypass-exploited-cve-2026-120017) (KEV 16 December)
+- [iis2bleed HTTP.sys over-read, CVE-2026-145705](/signals/microsoft-httpsys-iis2bleed-http2-range-over-read-cve-2026-145705) (KEV 16 December)
+- [Veeam Service Provider Console, CVE-2026-58073 and CVE-2026-58072](/signals/veeam-service-provider-console-exploited-cve-2026-58073-58072) (KEV 16 December)
+- [Next.js middleware authorization bypass, CVE-2025-29927](/signals/nextjs-middleware-auth-bypass-cve-2025-29927) (KEV 16 December)
+- [vCenter vmdir auth bypass, CVE-2026-123903](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 15 December)
+- [ONLYOFFICE Workspace ViewState RCE, CVE-2026-142119](/signals/onlyoffice-workspace-viewstate-rce-token-forgery-cve-2026-142119) (KEV 15 December)
 - [Vite dev server RCE, CVE-2026-140097](/signals/vite-dev-server-rce-cve-2026-140097) (KEV 11 December)
 - [Microsoft IIS path equivalence, CVE-2026-105519](/signals/microsoft-iis-path-equivalence-out-of-band-exploited-kev-cve-2026-105519) (KEV 10 December)
 - [JetBrains TeamCity agent takeover, CVE-2026-136858](/signals/jetbrains-teamcity-agent-registration-auth-bypass-cve-2026-136858) (KEV 10 December)
@@ -83,6 +94,44 @@ From [CISA's alert](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds
 | CVE-2026-156442 | Quantum CatDV Server, SQL injection. Due 26 December. [Dedicated Signal](/signals/quantum-catdv-server-zero-day-admin-takeover-kev-cve-2026-156441) |
 | CVE-2026-125615 | Six Apart Movable Type, OS command injection in mt-wizard.cgi. Due 26 December. [Dedicated Signal](/signals/movable-type-mt-wizard-rce-cve-2026-125615) |
 | CVE-2026-144980 | Six Apart Movable Type, observable discrepancy in Data API. Due 26 December. [Dedicated Signal](/signals/movable-type-data-api-kev-listing-framework-rce-cve-2026-144980) |
+
+## 16 December: 22 additions
+
+From [CISA's alert](https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog) and the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.16.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2022-32793 | Apple Multiple Products Out-of-Bounds Write Vulnerability. Due 19 December. Forensic triage No. |
+| CVE-2022-26771 | Apple Multiple Products Out-of-Bounds Write Vulnerability. Due 19 December. Forensic triage Yes. |
+| CVE-2024-3157 | Google Chromium Out-of-Bounds Write Vulnerability. Due 30 December. Forensic triage No. |
+| CVE-2026-120017 | SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability. Due 19 December. Forensic triage Yes. [Dedicated Signal](/signals/sap-netweaver-abap-saml-auth-bypass-exploited-cve-2026-120017) |
+| CVE-2025-29927 | Vercel Next.js Improper Authorization Vulnerability. Due 19 December. Forensic triage Yes. [Dedicated Signal](/signals/nextjs-middleware-auth-bypass-cve-2025-29927) |
+| CVE-2026-86934 | Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability. Due 19 December. Forensic triage Yes. |
+| CVE-2026-58072 | Veeam Service Provider Console Path Traversal Vulnerability. Due 19 December. Forensic triage Yes. [Dedicated Signal](/signals/veeam-service-provider-console-exploited-cve-2026-58073-58072) |
+| CVE-2026-58073 | Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability. Due 19 December. Forensic triage Yes. [Dedicated Signal](/signals/veeam-service-provider-console-exploited-cve-2026-58073-58072) |
+| CVE-2026-41225 | F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability. Due 19 December. Forensic triage Yes. |
+| CVE-2025-54249 | Adobe Experience Manager Server-Side Request Forgery Vulnerability. Due 30 December. Forensic triage No. |
+| CVE-2025-4576 | Liferay Portal and DXP Cross-Site Scripting Vulnerability. Due 19 December. Forensic triage No. |
+| CVE-2025-4123 | Grafana Cross-Site Scripting and Open Redirect Vulnerability. Due 30 December. Forensic triage No. |
+| CVE-2025-4388 | Liferay Portal and DXP Cross-Site Scripting Vulnerability. Due 19 December. Forensic triage No. |
+| CVE-2025-46337 | ADOdb SQL Injection Vulnerability. Due 19 December. Forensic triage Yes. |
+| CVE-2024-38474 | Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability. Due 19 December. Forensic triage Yes. |
+| CVE-2024-25608 | Liferay Portal and DXP Open Redirect Vulnerability. Due 30 December. Forensic triage No. |
+| CVE-2024-37152 | Argo Project Argo CD Improper Authentication Vulnerability. Due 19 December. Forensic triage No. |
+| CVE-2023-45648 | Apache Tomcat Improper Input Validation Vulnerability. Due 19 December. Forensic triage No. |
+| CVE-2022-0342 | Zyxel Multiple Firewalls Improper Authentication Vulnerability. Due 19 December. Forensic triage Yes. |
+| CVE-2026-142383 | Fortinet FortiWeb Path Traversal Vulnerability. Due 19 December. Forensic triage Yes. [Dedicated Signal](/signals/fortinet-fortiweb-gui-path-traversal-auth-bypass-exploited-cve-2026-142383) |
+| CVE-2026-131524 | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability. Due 19 December. Forensic triage Yes. [Dedicated Signal](/signals/cisco-asa-ftd-vpn-web-server-rce-exploited-cve-2026-131524) |
+| CVE-2026-145705 | Microsoft Windows Out-of-bounds Read Vulnerability. Due 19 December. Forensic triage No. [Dedicated Signal](/signals/microsoft-httpsys-iis2bleed-http2-range-over-read-cve-2026-145705) |
+
+## 15 December: two additions
+
+From [CISA's alert](https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog) and the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.15.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-123903 | Broadcom VMware vCenter Server, improper authentication. Due 18 December. Forensic triage Yes. [Dedicated Signal](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) |
+| CVE-2026-142119 | ONLYOFFICE Workspace, insufficient verification of data authenticity. Due 18 December. Forensic triage Yes. [Dedicated Signal](/signals/onlyoffice-workspace-viewstate-rce-token-forgery-cve-2026-142119) |
 
 ## 11 December: one addition
 
@@ -293,3 +342,5 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 - [SignDrop](https://git.projectnightcrawler.dev/NightmareEclipse/SignDrop)
 - [BigDiskBuster](https://git.projectnightcrawler.dev/NightmareEclipse/BigDiskBuster)
 - [CISA alert: 23 December 2026 (four additions)](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+- [CISA: 22 KEV additions, 16 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog)
+- [CISA: two KEV additions, 15 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog)
