@@ -39,6 +39,8 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 
 **Update, 16 December 2026 (evening):** re-checked against catalog **2026.12.16** (released 16 December 2026, 20:17 UTC, **1,850** entries). The 22 additions dated 16 December are below.
 
+**Update, 23 December 2026:** re-checked against catalog **2026.12.22** (released 22 December 2026, 17:44 UTC, **1,863** entries). No entries carry a dateAdded of 12 to 14 December or 19 to 21 December. The 15, 16, 17, 18 and 22 December additions (39 entries) are added below. The 16 December alert added 22 entries, 15 of them previously identified by Italy's CSIRT as targeted in campaigns using AI agents, as reported by Eclypsium's December InfraTrust report via BleepingComputer.
+
 **Update, 23 December 2026:** re-checked against catalog **2026.12.23** (released 23 December 2026, 17:48 UTC, **1,867** entries). Four additions dated 23 December (Quantum CatDV Server CVE-2026-156441 and CVE-2026-156442; Six Apart Movable Type CVE-2026-125615 and CVE-2026-144980) are added below, all with BOD 26-04 due date 26 December.
 
 Dedicated Signals now filed from this same gap (updated through **23 December**):
@@ -94,6 +96,42 @@ From [CISA's alert](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds
 | CVE-2026-156442 | Quantum CatDV Server, SQL injection. Due 26 December. [Dedicated Signal](/signals/quantum-catdv-server-zero-day-admin-takeover-kev-cve-2026-156441) |
 | CVE-2026-125615 | Six Apart Movable Type, OS command injection in mt-wizard.cgi. Due 26 December. [Dedicated Signal](/signals/movable-type-mt-wizard-rce-cve-2026-125615) |
 | CVE-2026-144980 | Six Apart Movable Type, observable discrepancy in Data API. Due 26 December. [Dedicated Signal](/signals/movable-type-data-api-kev-listing-framework-rce-cve-2026-144980) |
+
+## 22 December: two additions
+
+From the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.22.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-138442 | ServiceNow AI Platform Unsafe Reflection Vulnerability. Due 25 December. Forensic triage Yes. [Dedicated Signal](/signals/servicenow-ai-platform-sandbox-escape-rce-cve-2026-138442) |
+| CVE-2026-145459 | Apple iOS and iPadOS SQL Injection Vulnerability. Due 25 December. Forensic triage Yes. [Dedicated Signal](/signals/apple-ios-mobilebackup-zero-day-targeted-attacks-cve-2026-145459) |
+
+## 18 December: ten additions
+
+From the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.22.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-146857 | Mitel MiCollab SQL Injection Vulnerability. Due 21 December. Forensic triage Yes. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+| CVE-2026-146859 | Mitel MiCollab OS Command Injection Vulnerability. Due 21 December. Forensic triage Yes. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+| CVE-2026-146868 | Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability. Due 21 December. Forensic triage Yes. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+| CVE-2026-146879 | Mitel MiCollab Use of Hard-coded Credentials Vulnerability. Due 21 December. Forensic triage No. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+| CVE-2026-146888 | Mitel MiCollab OS Command Injection Vulnerability. Due 21 December. Forensic triage Yes. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+| CVE-2026-152070 | Acronis Backup Improper Authorization Vulnerability. Due 1 January 2027. Forensic triage No. [Dedicated Signal](/signals/acronis-backup-cpanel-plugin-exploited-privesc-cve-2026-152070-152079) |
+| CVE-2026-152079 | Acronis Backup OS Command Injection Vulnerability. Due 1 January 2027. Forensic triage No. [Dedicated Signal](/signals/acronis-backup-cpanel-plugin-exploited-privesc-cve-2026-152070-152079) |
+| CVE-2026-155111 | Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability. Due 21 December. Forensic triage Yes. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+| CVE-2026-155112 | Mitel MiCollab OS Command Injection Vulnerability. Due 21 December. Forensic triage Yes. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+| CVE-2026-155117 | Mitel MiCollab Untrusted Search Path Vulnerability. Due 21 December. Forensic triage Yes. [Dedicated Signal](/signals/mitel-micollab-mivb-svi-exploited-batch-cve-2026-146888) |
+
+## 17 December: three additions
+
+From the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.22.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-133146 | Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability. Due 20 December. Forensic triage Yes. |
+| CVE-2026-151754 | Barracuda Email Security Gateway OS Command Injection Vulnerability. Due 20 December. Forensic triage Yes. |
+| CVE-2026-154269 | Drupal Core Missing Authorization Vulnerability. Due 20 December. Forensic triage No. |
 
 ## 16 December: 22 additions
 
@@ -326,6 +364,7 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 
 ## Sources
 
+- [CISA KEV JSON feed, catalog 2026.12.22](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
 - [CISA KEV JSON feed, catalog 2026.12.11](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
 - [CISA: one KEV addition, 11 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog)
 - [CISA: six KEV additions, 9 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog)
