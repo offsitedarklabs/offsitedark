@@ -13,7 +13,7 @@ draft: false
 
 ## Summary
 
-Signals already cover the [2–4 September cluster](/signals/cisa-kev-september-2026-cluster) and the [8–9 September cluster](/signals/cisa-kev-september-8-9-2026). A pass of KEV catalog **2026.11.25** (1,805 entries) counted **102 additions dated 2026-09-10 through 2026-11-25** with no matching file in `content/news` at the start of that pass.
+Signals already cover the [2-4 September cluster](/signals/cisa-kev-september-2026-cluster) and the [8-9 September cluster](/signals/cisa-kev-september-8-9-2026). A pass of KEV catalog **2026.11.25** (1,805 entries) counted **102 additions dated 2026-09-10 through 2026-11-25** with no matching file in `content/news` at the start of that pass.
 
 This card is the index for that window. It is not 102 advisories. The 20, 24, and 25 November alerts were opened again and the type names below are CISA’s. Earlier rows are the CVE IDs that pass flagged; their full catalog text was not re-opened one by one. BOD **26-04** still requires federal civilian agencies to prioritize KEV items on publicly exposed assets that yield total control, and to check for compromise before trusting the patch.
 
@@ -250,7 +250,7 @@ From [CISA's alert](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds
 
 All three had a due date of 30 November.
 
-## 25 November — ten additions
+## 25 November: ten additions
 
 [CISA’s alert](https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog) names these, and only these type strings:
 
@@ -259,27 +259,27 @@ All three had a due date of 30 November.
 | CVE-2023-25914 | Danfoss AK-SM 800A path traversal |
 | CVE-2023-25915 | Danfoss AK-SM 800A improper input validation |
 | CVE-2025-41450 | Danfoss AK-SM 800A improper authentication |
-| CVE-2026-103406 | HPE Juniper Session Smart Conductor and Router, OS command injection — [dedicated Signal](/signals/juniper-session-smart-conductor-rce-cve-2026-103406) |
-| CVE-2026-133275 | Mitel MiCollab, unrestricted upload of a dangerous file type — [dedicated Signal](/signals/mitel-micollab-zero-day-ai-intrusions-cve-2026-133323) |
+| CVE-2026-103406 | HPE Juniper Session Smart Conductor and Router, OS command injection: [dedicated Signal](/signals/juniper-session-smart-conductor-rce-cve-2026-103406) |
+| CVE-2026-133275 | Mitel MiCollab, unrestricted upload of a dangerous file type: [dedicated Signal](/signals/mitel-micollab-zero-day-ai-intrusions-cve-2026-133323) |
 | CVE-2026-133303 | Mitel MiCollab, XML injection |
 | CVE-2026-133311 | Mitel MiCollab, weak authentication |
 | CVE-2026-133323 | Mitel MiCollab, OS command injection |
 | CVE-2026-133324 | Mitel MiCollab, not failing securely |
-| CVE-2026-133469 | Vates Xen Orchestra, improper validation of a specified type of input — [dedicated Signal](/signals/vates-xen-orchestra-auth-bypass-cve-2026-133469) |
+| CVE-2026-133469 | Vates Xen Orchestra, improper validation of a specified type of input: [dedicated Signal](/signals/vates-xen-orchestra-auth-bypass-cve-2026-133469) |
 
 The three Danfoss IDs are 2023 and 2025. They are new to *this* catalog drop, not new bugs.
 
-## 24 November — three additions
+## 24 November: three additions
 
 [The alert](https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog):
 
 | CVE | CISA’s name |
 |-----|-------------|
 | CVE-2026-131914 | Idunno AntiCsrf, deserialization of untrusted data |
-| CVE-2026-132165 | Drupal core, remote code execution — [dedicated Signal](/signals/drupal-fail2install-takeover-cve-2026-136716) |
-| CVE-2026-132224 | Optimizely Web Experimentation — [dedicated Signal](/signals/optimizely-web-experimentation-cve-2026-132224) |
+| CVE-2026-132165 | Drupal core, remote code execution: [dedicated Signal](/signals/drupal-fail2install-takeover-cve-2026-136716) |
+| CVE-2026-132224 | Optimizely Web Experimentation: [dedicated Signal](/signals/optimizely-web-experimentation-cve-2026-132224) |
 
-## 23 November — two additions
+## 23 November: two additions
 
 [The alert](https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog) (remediation due **26 November 2026**, BOD 26-04 forensic triage; covered in [our dedicated Signal](/signals/monai-label-mailassure-kev-nov-23-2026)):
 
@@ -288,7 +288,7 @@ The three Danfoss IDs are 2023 and 2025. They are new to *this* catalog drop, no
 | CVE-2026-133968 | Project MONAI MONAI Label path traversal (CAIRN autonomous AI-agent zero-day) |
 | CVE-2026-134624 | N-able MailAssure (SpamExperts) SSRF |
 
-## 20 November — four additions
+## 20 November: four additions
 
 [The alert](https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog):
 
@@ -299,7 +299,7 @@ The three Danfoss IDs are 2023 and 2025. They are new to *this* catalog drop, no
 | CVE-2026-123890 | VMware vCenter, authentication bypass using an alternate path or channel (ARMORY CASTLE / `BONESAW` since Sept; contrast with non-KEV `CVE-2026-123903` in [VMSA-2026-0011](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903)) |
 | CVE-2026-129448 | Apache Roller, deserialization of untrusted data |
 
-## 10–18 November — verified catalog rows
+## 10-18 November: verified catalog rows
 
 Catalog `2026.11.25` also includes these November additions verified directly against the JSON export:
 
@@ -345,7 +345,7 @@ Three repos on Project Nightcrawler have no Signal yet. The pages were opened. T
 
 ## What was checked and is not a new story
 
-CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a September-to-November archive. The critical JSON feed is KEV, or CVSS at least 9.0 on a tracked product, or EPSS at least 10% with CVSS at least 7.0. Re-checked **27 November 2026** after the 18:03 UTC release: CISA KEV is at catalog `2026.11.27` (1,808 entries). Three CVEs were added on 27 November: GeoServer `CVE-2026-120705` and `CVE-2026-129243` (due 30 November), and Drupal `CVE-2026-136716` (due 30 November). Church of Malware’s visible 25–26 November stream adds Cacti `4HTTP2SHELL` ([dedicated Signal](/signals/cacti-4http2root-unpatched-sqli-rce-zero-day)), while Sploitus Trending on 27 November indexes already-covered [React2Shell](/signals/react2shell-cve-2025-55182), [Node2Shell](/signals/node2shell-cve-2026-111497), [Chrome CVE-2026-134401](/signals/chrome-variations-sandbox-escape-cve-2026-134401), [binary-parser CVE-2026-134814](/signals/binary-parser-code-injection-cve-2026-134814), an October NGINX map/regex PoC (`CVE-2026-93479`, patched in `1.30.6 / 1.31.7`; noted in [our NGINX update](/signals/nginx2root-http2-heap-overflow-cve-2026-123007)), Linux kernel POSIX timer UAF `CVE-2026-98260`, and a non-CVE Windows `FileLock.sys` LPE PoC. Confirmed **absent** from KEV catalog `2026.11.27` as of 27 November: Cacti `4HTTP2ROOT`, Mitel OpenScape `MISA-2026-0013` (`CVE-2026-137724 / -137721 / -137723`), RealVNC `CVE-2026-137738`, Broadcom `VMSA-2026-0011` (`CVE-2026-123903` et al.), Jenkins `CVE-2026-136835`, Webmin `CVE-2026-137715`, W3 Total Cache `CVE-2026-119071 / -135616`, Sneeit/CRMPerks (`CVE-2026-106125 / -115867`), GeoServer `CVE-2026-129245`, NGINX2Root `CVE-2026-123007`, Hex.pm `CVE-2026-129514`, SEPPMAIL `CVE-2026-130637`, and `llama.cpp` `CVE-2026-137567`.
+CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a September-to-November archive. The critical JSON feed is KEV, or CVSS at least 9.0 on a tracked product, or EPSS at least 10% with CVSS at least 7.0. Re-checked **27 November 2026** after the 18:03 UTC release: CISA KEV is at catalog `2026.11.27` (1,808 entries). Three CVEs were added on 27 November: GeoServer `CVE-2026-120705` and `CVE-2026-129243` (due 30 November), and Drupal `CVE-2026-136716` (due 30 November). Church of Malware’s visible 25-26 November stream adds Cacti `4HTTP2SHELL` ([dedicated Signal](/signals/cacti-4http2root-unpatched-sqli-rce-zero-day)), while Sploitus Trending on 27 November indexes already-covered [React2Shell](/signals/react2shell-cve-2025-55182), [Node2Shell](/signals/node2shell-cve-2026-111497), [Chrome CVE-2026-134401](/signals/chrome-variations-sandbox-escape-cve-2026-134401), [binary-parser CVE-2026-134814](/signals/binary-parser-code-injection-cve-2026-134814), an October NGINX map/regex PoC (`CVE-2026-93479`, patched in `1.30.6 / 1.31.7`; noted in [our NGINX update](/signals/nginx2root-http2-heap-overflow-cve-2026-123007)), Linux kernel POSIX timer UAF `CVE-2026-98260`, and a non-CVE Windows `FileLock.sys` LPE PoC. Confirmed **absent** from KEV catalog `2026.11.27` as of 27 November: Cacti `4HTTP2ROOT`, Mitel OpenScape `MISA-2026-0013` (`CVE-2026-137724 / -137721 / -137723`), RealVNC `CVE-2026-137738`, Broadcom `VMSA-2026-0011` (`CVE-2026-123903` et al.), Jenkins `CVE-2026-136835`, Webmin `CVE-2026-137715`, W3 Total Cache `CVE-2026-119071 / -135616`, Sneeit/CRMPerks (`CVE-2026-106125 / -115867`), GeoServer `CVE-2026-129245`, NGINX2Root `CVE-2026-123007`, Hex.pm `CVE-2026-129514`, SEPPMAIL `CVE-2026-130637`, and `llama.cpp` `CVE-2026-137567`.
 
 ## Operator order
 
@@ -355,7 +355,7 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 
 ## Related Signals
 
-- [CISA KEV 8–9 September](/signals/cisa-kev-september-8-9-2026)
+- [CISA KEV 8-9 September](/signals/cisa-kev-september-8-9-2026)
 - [CISA KEV early September](/signals/cisa-kev-september-2026-cluster)
 - [Optimizely](/signals/optimizely-web-experimentation-cve-2026-132224)
 - [php2shell](/signals/php2shell-unauth-rce-cve-2026-109618)
@@ -373,9 +373,9 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 - [CISA: one KEV addition, 3 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog)
 - [CISA: two KEV additions, 30 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 - [CISA: three KEV additions, 27 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog)
-- [CISA — 10 KEV additions, 25 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog)
-- [CISA — three KEV additions, 24 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog)
-- [CISA — four KEV additions, 20 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+- [CISA: 10 KEV additions, 25 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog)
+- [CISA: three KEV additions, 24 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog)
+- [CISA: four KEV additions, 20 November 2026](https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog)
 - [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
 - [FastUnlock](https://git.projectnightcrawler.dev/NightmareEclipse/FastUnlock)
 - [SignDrop](https://git.projectnightcrawler.dev/NightmareEclipse/SignDrop)
