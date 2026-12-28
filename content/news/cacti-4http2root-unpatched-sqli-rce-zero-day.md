@@ -41,6 +41,8 @@ Because Cacti servers routinely store SNMP community strings, device logins, SSH
    - Audit `poller_item.arg1` for unexpected shell commands, redirects, or modified `action`/`host_id` entries, and inspect web/PHP logs for non-numeric value warnings alongside `auth_profile.php?action=update_data` followed by `graph_realtime.php?action=init`.
 4. **Rotate credentials if tampering is found:** Assume SNMP strings, stored device credentials, mail relay passwords, and `include/config.php` secrets were exposed.
 
+Related: [Cacti nginx and PHP-FPM unauthenticated admin account creation](/signals/cacti-nginx-php-fpm-auth-bypass-admin-account-dec-2026).
+
 ## Sources
 
 - [watchTowr — 4HTTP2ROOT FAQ: Cacti Zero-Day Exposure and Fix](https://watchtowr.com/intelligence/4http2root-cacti-zero-day-faq/)

@@ -13,6 +13,8 @@ draft: false
 
 ## Summary
 
+**Update, 28 December 2026 (service restoration):** At 07:35 CST, Blackboard said on its [status page](https://status.blackboard.com/incidents/c35ypdd8l8zq) that all Blackboard LMS instances had been restored except for the small number of customers affected by and notified about the security incident. Institutions still having SSO problems should follow Blackboard's instructions for updating SAML and contact support. Blackboard requires the identity provider to sign both the SAML response and the SAML assertion.
+
 **Update, 28 December 2026:** In a letter on its [outage updates page](https://www.blackboard.com/outage-updates) (last updated 27 December, 17:30 CST), Blackboard said it found unauthorized access to a limited number of customer LMS environments through a configuration issue in single sign-on (SSO). It has contacted the institutions it believes were directly impacted, says data of a limited number of institutions may have been affected, and says no unauthorized data access happened outside them. It rotated credentials it identified as potentially exposed, changed its sign-in process and hired a forensics firm. Restoration began for most customers, with service expected back over 24 to 36 hours; some customers must change their configuration before access returns. Blackboard has not named an attacker or said what data was involved. Status: **Actively Exploited** (confirmed unauthorized access).
 
 **Blackboard** took its learning management system offline as a precaution on **26 December 2026 at 03:47 CST** (09:47 UTC) while it investigates a security incident. The incident is still marked as under investigation. Status: **Disclosed**. No CVE has been associated with the incident.
