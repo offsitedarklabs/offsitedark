@@ -323,7 +323,7 @@ Catalog `2026.11.25` also includes these November additions verified directly ag
 | 2026-11-18 | **CVE-2024-10441** | Synology DiskStation Manager (DSM), improper output encoding (**Known ransomware campaign use**) | 2026-11-21 |
 | 2026-11-18 | **CVE-2026-40217** | BerriAI LiteLLM (see [CVE-2026-42208](/signals/litellm-proxy-sqli-cve-2026-42208)) | 2026-12-02 |
 | 2026-11-18 | **CVE-2026-90817** | Vanderbilt University REDCap code injection | 2026-11-21 |
-| 2026-11-18 | **CVE-2026-90436** | Apache Axis unsafe reflection | 2026-11-21 |
+| 2026-11-18 | **CVE-2026-90436** | Apache Axis unsafe reflection (used in the [Citrix Endpoint Management cloud breach](/signals/citrix-endpoint-management-cloud-breach-dec-2026)) | 2026-11-21 |
 | 2026-11-17 | **CVE-2026-115731** | Perforce Puppet Enterprise deserialization of untrusted data | 2026-12-01 |
 | 2026-11-13 | **CVE-2026-123039** | Check Point Gaia DynamicCLI world-writable socket LPE (chained with PHP2Shell per `sk1000362`) | 2026-11-16 |
 | 2026-11-13 | **CVE-2026-114713** | UnrealIRCd | 2026-11-16 |
