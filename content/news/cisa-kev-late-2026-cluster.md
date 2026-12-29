@@ -5,7 +5,7 @@ date: 2026-11-25
 type: news
 category: news
 tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix, cisco, f5]
-excerpt: "Catalog 2026.12.28 (1,870 entries) adds SonicWall SMA1000 CVE-2026-152654, Six Apart Movable Type CVE-2026-139968 and Rocket Terminal Emulator CVE-2026-155261 on 28 December, all due 31 December. Catalog 2026.12.23 added Quantum CatDV Server CVE-2026-156441 and CVE-2026-156442 plus Movable Type CVE-2026-125615 and CVE-2026-144980. Earlier December additions include Vite, TeamCity, FortiManager, Microsoft IIS, PAN-OS, F5 BIG-IP APM and Cisco. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
+excerpt: "Catalog 2026.12.29 (1,874 entries) adds Nu Html Checker CVE-2026-161211, GLPI GenericObject CVE-2026-52728, GLPI CVE-2020-15175 and CAREL boss CVE-2026-149358 on 29 December, all due 1 January 2027. Catalog 2026.12.28 added SonicWall SMA1000 CVE-2026-152654, Six Apart Movable Type CVE-2026-139968 and Rocket Terminal Emulator CVE-2026-155261. Earlier December additions include Quantum CatDV, Vite, TeamCity, FortiManager, Microsoft IIS, PAN-OS, F5 BIG-IP APM and Cisco."
 source: "CISA"
 sourceUrl: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
 draft: false
@@ -45,8 +45,13 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 
 **Update, 28 December 2026:** re-checked against catalog **2026.12.28** (released 28 December 2026, 18:50 UTC, **1,870** entries). No entries carry a dateAdded of 24 to 27 December. Three additions dated 28 December (SonicWall SMA1000 CVE-2026-152654, Six Apart Movable Type CVE-2026-139968 and Rocket Terminal Emulator CVE-2026-155261) are added below, all due 31 December.
 
+**Update, 29 December 2026:** re-checked against catalog **2026.12.29** (released 29 December 2026, 17:48 UTC, **1,874** entries). Four additions dated 29 December (Nu Html Checker CVE-2026-161211, GLPI GenericObject plugin CVE-2026-52728, GLPI CVE-2020-15175 and CAREL boss supervisors CVE-2026-149358) are added below, all due 1 January 2027.
+
 Dedicated Signals now filed from this same gap (updated through **28 December**):
 
+- [CAREL boss supervisors predictable admin credentials, CVE-2026-149358](/signals/carel-boss-supervisors-predictable-admin-credentials-kev-cve-2026-149358) (KEV 29 December)
+- [GLPI GenericObject PHP injection, CVE-2026-52728](/signals/glpi-genericobject-locale-php-injection-kev-cve-2026-52728) (KEV 29 December)
+- [Nu Html Checker unauthenticated RCE, CVE-2026-161211](/signals/nu-html-checker-vnu-schema-unauthenticated-rce-cve-2026-161211) (KEV 29 December)
 - [Rocket TE Web unauthenticated WebSocket proxy, CVE-2026-155261](/signals/rocket-te-web-unauthenticated-websocket-proxy-kev-cve-2026-155261) (KEV 28 December)
 - [SonicWall SMA 1000 management API auth bypass, CVE-2026-152654](/signals/sonicwall-sma1000-management-api-auth-bypass-cve-2026-152654) (KEV 28 December)
 - [Six Apart Movable Type Listing Framework Perl RCE, CVE-2026-139968](/signals/movable-type-data-api-kev-listing-framework-rce-cve-2026-144980) (KEV 28 December)
@@ -90,6 +95,17 @@ Dedicated Signals now filed from this same gap (updated through **28 December**)
 - [Vates Xen Orchestra auth bypass, CVE-2026-133469](/signals/vates-xen-orchestra-auth-bypass-cve-2026-133469) (KEV 25 November)
 - [VMware vCenter CVE-2026-123890 vs VMSA-2026-0011 (CVE-2026-123903)](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 20 November context)
 - [Java4Shell, CVE-2026-114938](/signals/java4shell-openjdk-base64-cve-2026-114938) is the 17 November CISA *alert*. It is not a row in the KEV JSON.
+
+## 29 December: four additions
+
+From the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.29. CISA's alert page for the day returned HTTP 403 at check time; the rows below come from the feed.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-161211 | Validator Nu.Validator, improper control of generation of code. Due 1 January 2027. [Dedicated Signal](/signals/nu-html-checker-vnu-schema-unauthenticated-rce-cve-2026-161211) |
+| CVE-2026-52728 | pluginsGLPI GenericObject, improper control of generation of code. CISA notes it was seen chained with a separate authorization weakness for unauthenticated RCE. Due 1 January 2027. [Dedicated Signal](/signals/glpi-genericobject-locale-php-injection-kev-cve-2026-52728) |
+| CVE-2020-15175 | Teclib GLPI, files or directories accessible to external parties (`pluginimage.send.php`). Fixed in GLPI 9.5.2 per the [GLPI advisory](https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp). Due 1 January 2027. |
+| CVE-2026-149358 | CAREL boss Supervisors, use of weak credentials. Due 1 January 2027. [Dedicated Signal](/signals/carel-boss-supervisors-predictable-admin-credentials-kev-cve-2026-149358) |
 
 ## 28 December: three additions
 
@@ -379,6 +395,7 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 
 ## Sources
 
+- [CISA KEV JSON feed, catalog 2026.12.29](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
 - [CISA alert: 28 December 2026 (three additions)](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 - [CISA KEV JSON feed, catalog 2026.12.28](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
 - [CISA KEV JSON feed, catalog 2026.12.22](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
