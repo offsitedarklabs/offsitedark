@@ -5,7 +5,7 @@ date: 2026-11-25
 type: news
 category: news
 tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix, cisco, f5]
-excerpt: "Catalog 2026.12.23 (1,867 entries) adds Quantum CatDV Server CVE-2026-156441 and CVE-2026-156442 plus Six Apart Movable Type CVE-2026-125615 and CVE-2026-144980 on 23 December, all due 26 December. Earlier December additions include Vite CVE-2026-140097 on 11 December. On 10 December: JetBrains TeamCity CVE-2026-136858, FortiManager/FortiAnalyzer CVE-2026-147577 and Microsoft IIS CVE-2026-105519, due 13 December, and PAN-OS CVE-2026-0342, due 24 December. On 9 December: NemesIIS CVE-2026-142748, F5 BIG-IP APM, Cisco Secure Email Gateway, Linux kernel CVE-2026-52910, F5 AI Guardrails and WhatsApp. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
+excerpt: "Catalog 2026.12.28 (1,870 entries) adds SonicWall SMA1000 CVE-2026-152654, Six Apart Movable Type CVE-2026-139968 and Rocket Terminal Emulator CVE-2026-155261 on 28 December, all due 31 December. Catalog 2026.12.23 added Quantum CatDV Server CVE-2026-156441 and CVE-2026-156442 plus Movable Type CVE-2026-125615 and CVE-2026-144980. Earlier December additions include Vite, TeamCity, FortiManager, Microsoft IIS, PAN-OS, F5 BIG-IP APM and Cisco. 102 additions dated 10 September through 25 November were not in Signals at the first pass."
 source: "CISA"
 sourceUrl: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
 draft: false
@@ -43,8 +43,13 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 
 **Update, 23 December 2026:** re-checked against catalog **2026.12.23** (released 23 December 2026, 17:48 UTC, **1,867** entries). Four additions dated 23 December (Quantum CatDV Server CVE-2026-156441 and CVE-2026-156442; Six Apart Movable Type CVE-2026-125615 and CVE-2026-144980) are added below, all with BOD 26-04 due date 26 December.
 
-Dedicated Signals now filed from this same gap (updated through **23 December**):
+**Update, 28 December 2026:** re-checked against catalog **2026.12.28** (released 28 December 2026, 18:50 UTC, **1,870** entries). No entries carry a dateAdded of 24 to 27 December. Three additions dated 28 December (SonicWall SMA1000 CVE-2026-152654, Six Apart Movable Type CVE-2026-139968 and Rocket Terminal Emulator CVE-2026-155261) are added below, all due 31 December.
 
+Dedicated Signals now filed from this same gap (updated through **28 December**):
+
+- [Rocket TE Web unauthenticated WebSocket proxy, CVE-2026-155261](/signals/rocket-te-web-unauthenticated-websocket-proxy-kev-cve-2026-155261) (KEV 28 December)
+- [SonicWall SMA 1000 management API auth bypass, CVE-2026-152654](/signals/sonicwall-sma1000-management-api-auth-bypass-cve-2026-152654) (KEV 28 December)
+- [Six Apart Movable Type Listing Framework Perl RCE, CVE-2026-139968](/signals/movable-type-data-api-kev-listing-framework-rce-cve-2026-144980) (KEV 28 December)
 - [Quantum CatDV Server zero-day chain, CVE-2026-156441 and CVE-2026-156442](/signals/quantum-catdv-server-zero-day-admin-takeover-kev-cve-2026-156441) (KEV 23 December)
 - [Six Apart Movable Type Data API flaw and Perl RCE, CVE-2026-144980](/signals/movable-type-data-api-kev-listing-framework-rce-cve-2026-144980) (KEV 23 December)
 - [Six Apart Movable Type mt-wizard.cgi RCE, CVE-2026-125615](/signals/movable-type-mt-wizard-rce-cve-2026-125615) (KEV 23 December)
@@ -85,6 +90,16 @@ Dedicated Signals now filed from this same gap (updated through **23 December**)
 - [Vates Xen Orchestra auth bypass, CVE-2026-133469](/signals/vates-xen-orchestra-auth-bypass-cve-2026-133469) (KEV 25 November)
 - [VMware vCenter CVE-2026-123890 vs VMSA-2026-0011 (CVE-2026-123903)](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 20 November context)
 - [Java4Shell, CVE-2026-114938](/signals/java4shell-openjdk-base64-cve-2026-114938) is the 17 November CISA *alert*. It is not a row in the KEV JSON.
+
+## 28 December: three additions
+
+From [CISA's alert](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog) and the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.28.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-152654 | SonicWall SMA1000 Appliances, authentication bypass using an alternate path or channel. Due 31 December. [Dedicated Signal](/signals/sonicwall-sma1000-management-api-auth-bypass-cve-2026-152654) |
+| CVE-2026-139968 | Six Apart Movable Type, code injection. Due 31 December. [Dedicated Signal](/signals/movable-type-data-api-kev-listing-framework-rce-cve-2026-144980) |
+| CVE-2026-155261 | Rocket Software Rocket Terminal Emulator, missing authentication for critical function. Due 31 December. [Dedicated Signal](/signals/rocket-te-web-unauthenticated-websocket-proxy-kev-cve-2026-155261) |
 
 ## 23 December: four additions
 
@@ -364,6 +379,8 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 
 ## Sources
 
+- [CISA alert: 28 December 2026 (three additions)](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)
+- [CISA KEV JSON feed, catalog 2026.12.28](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
 - [CISA KEV JSON feed, catalog 2026.12.22](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
 - [CISA KEV JSON feed, catalog 2026.12.11](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
 - [CISA: one KEV addition, 11 December 2026](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog)
