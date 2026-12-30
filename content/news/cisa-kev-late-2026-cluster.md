@@ -5,7 +5,7 @@ date: 2026-11-25
 type: news
 category: news
 tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix, cisco, f5]
-excerpt: "Catalog 2026.12.29 (1,874 entries) adds Nu Html Checker CVE-2026-161211, GLPI GenericObject CVE-2026-52728, GLPI CVE-2020-15175 and CAREL boss CVE-2026-149358 on 29 December, all due 1 January 2027. Catalog 2026.12.28 added SonicWall SMA1000 CVE-2026-152654, Six Apart Movable Type CVE-2026-139968 and Rocket Terminal Emulator CVE-2026-155261. Earlier December additions include Quantum CatDV, Vite, TeamCity, FortiManager, Microsoft IIS, PAN-OS, F5 BIG-IP APM and Cisco."
+excerpt: "Catalog 2026.12.30 (1,882 entries) adds eight PaperCut NG/MF, Trellix HX and VMware vCenter vulnerabilities on 30 December 2026, due 2 or 13 January 2027. Catalog 2026.12.29 added Nu Html Checker, GLPI and CAREL boss flaws. Earlier December additions include SonicWall SMA1000, Quantum CatDV, Vite, TeamCity, FortiManager and Cisco."
 source: "CISA"
 sourceUrl: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
 draft: false
@@ -47,8 +47,13 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 
 **Update, 29 December 2026:** re-checked against catalog **2026.12.29** (released 29 December 2026, 17:48 UTC, **1,874** entries). Four additions dated 29 December (Nu Html Checker CVE-2026-161211, GLPI GenericObject plugin CVE-2026-52728, GLPI CVE-2020-15175 and CAREL boss supervisors CVE-2026-149358) are added below, all due 1 January 2027.
 
+**Update, 30 December 2026:** re-checked against catalog **2026.12.30** (released 30 December 2026, 15:51 UTC, **1,882** entries). Eight additions dated 30 December (three Trellix HX, four PaperCut NG/MF and one VMware vCenter) are added below. Six are due 2 January 2027; PaperCut CVE-2026-160616 and CVE-2026-160618 are due 13 January 2027.
+
 Dedicated Signals now filed from this same gap (updated through **28 December**):
 
+- [Trellix HX zero-day chain, CVE-2026-13403](/signals/trellix-hx-appliances-zero-day-rce-auth-bypass-cve-2026-13403) (KEV 30 December)
+- [PaperCut NG/MF attack chains, CVE-2026-160619](/signals/papercut-ng-mf-ai-assisted-zero-day-attacks-dec-2026) (KEV 30 December)
+- [VMware vCenter sendmail command injection, CVE-2026-149566](/signals/vmware-vcenter-sendmail-command-injection-cve-2026-149566) (KEV 30 December)
 - [CAREL boss supervisors predictable admin credentials, CVE-2026-149358](/signals/carel-boss-supervisors-predictable-admin-credentials-kev-cve-2026-149358) (KEV 29 December)
 - [GLPI GenericObject PHP injection, CVE-2026-52728](/signals/glpi-genericobject-locale-php-injection-kev-cve-2026-52728) (KEV 29 December)
 - [Nu Html Checker unauthenticated RCE, CVE-2026-161211](/signals/nu-html-checker-vnu-schema-unauthenticated-rce-cve-2026-161211) (KEV 29 December)
@@ -95,6 +100,21 @@ Dedicated Signals now filed from this same gap (updated through **28 December**)
 - [Vates Xen Orchestra auth bypass, CVE-2026-133469](/signals/vates-xen-orchestra-auth-bypass-cve-2026-133469) (KEV 25 November)
 - [VMware vCenter CVE-2026-123890 vs VMSA-2026-0011 (CVE-2026-123903)](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 20 November context)
 - [Java4Shell, CVE-2026-114938](/signals/java4shell-openjdk-base64-cve-2026-114938) is the 17 November CISA *alert*. It is not a row in the KEV JSON.
+
+## 30 December: eight additions
+
+From the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.30. No CISA alert for this date was in CISA's advisory feed at check time; the rows below come from the JSON feed.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-13403 | Trellix HX Console Server-Side Request Forgery Vulnerability. Due 2 January 2027. [Dedicated Signal](/signals/trellix-hx-appliances-zero-day-rce-auth-bypass-cve-2026-13403) |
+| CVE-2026-107101 | Trellix HX Console Authentication Bypass by Spoofing Vulnerability. Due 2 January 2027. [Dedicated Signal](/signals/trellix-hx-appliances-zero-day-rce-auth-bypass-cve-2026-13403) |
+| CVE-2026-107105 | Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability. Due 2 January 2027. [Dedicated Signal](/signals/trellix-hx-appliances-zero-day-rce-auth-bypass-cve-2026-13403) |
+| CVE-2026-94182 | PaperCut NG/MF Weak Authentication Vulnerability. Due 2 January 2027. [Dedicated Signal](/signals/papercut-ng-mf-ai-assisted-zero-day-attacks-dec-2026) |
+| CVE-2026-160616 | PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability. Due 13 January 2027. [Dedicated Signal](/signals/papercut-ng-mf-ai-assisted-zero-day-attacks-dec-2026) |
+| CVE-2026-160618 | PaperCut MF External Control of File Name or Path Vulnerability. Due 13 January 2027. [Dedicated Signal](/signals/papercut-ng-mf-ai-assisted-zero-day-attacks-dec-2026) |
+| CVE-2026-160619 | PaperCut MF Deserialization of Untrusted Data Vulnerability. Due 2 January 2027. [Dedicated Signal](/signals/papercut-ng-mf-ai-assisted-zero-day-attacks-dec-2026) |
+| CVE-2026-149566 | Broadcom VMware vCenter OS Command Injection Vulnerability. Due 2 January 2027. [Dedicated Signal](/signals/vmware-vcenter-sendmail-command-injection-cve-2026-149566) |
 
 ## 29 December: four additions
 

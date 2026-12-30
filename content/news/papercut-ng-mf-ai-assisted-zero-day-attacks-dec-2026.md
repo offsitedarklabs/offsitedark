@@ -4,8 +4,8 @@ slug: "papercut-ng-mf-ai-assisted-zero-day-attacks-dec-2026"
 date: 2026-12-24
 type: news
 category: news
-tags: [papercut, zero-day, rce, deserialization, privilege-escalation, cve-2026-160619, cve-2026-160620, emergency-patch]
-excerpt: "PaperCut released NG/MF 26.0.8 and 25.0.15 on 29 December 2026 (AEDT) for seven CVEs after targeted attacks that chained up to four of them for RCE. The two critical ones are CVE-2026-160619 and CVE-2026-160620, CVSS 4.0 9.2 each. No fix for 24.x or earlier. Not in CISA KEV."
+tags: [papercut, zero-day, rce, deserialization, privilege-escalation, cve-2026-160619, cve-2026-160620, emergency-patch, kev]
+excerpt: "PaperCut released NG/MF 26.0.8 and 25.0.15 on 29 December 2026 (AEDT) for seven CVEs after targeted attacks that chained up to four of them for RCE. The two critical ones are CVE-2026-160619 and CVE-2026-160620, CVSS 4.0 9.2 each. No fix for 24.x or earlier. CVE-2026-160619, CVE-2026-160616, CVE-2026-160618 and CVE-2026-94182: added to CISA KEV on 30 December 2026."
 source: "PaperCut"
 sourceUrl: "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
 draft: false
@@ -50,6 +50,8 @@ Upgrade note from PaperCut: Release Stations on separate computers stop connecti
 
 ## Exploitation status
 
+**Update, 30 December 2026:** Added to CISA KEV (catalog `2026.12.30`): CVE-2026-160619, CVE-2026-160616, CVE-2026-160618 and the earlier CVE-2026-94182. CVE-2026-94182 is a weak authentication flaw in the Release Station XML-RPC functionality that can give an unauthenticated attacker a valid token. CVE-2026-160619 and CVE-2026-94182 are due 2 January 2027, and CISA requires forensic triage for both. CVE-2026-160616 and CVE-2026-160618 are due 13 January 2027. Fixed in 26.0.8 and 25.0.15. PaperCut also added guidance on 30 December asking operators to check for unrecognized devices even if they already checked. Sources: [CISA KEV feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), [PaperCut bulletin](https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/).
+
 - **In the wild:** Confirmed by PaperCut ("aware of targeted exploitation of servers").
 - **Public PoC:** None publicly released; technical details embargoed until patches are live.
 - **KEV:** Not listed in CISA KEV as of 24 December 2026 (no CVE IDs published yet).
@@ -65,6 +67,8 @@ Upgrade note from PaperCut: Release Stations on separate computers stop connecti
 ## Sources
 
 - [PaperCut NG/MF Security Bulletin (29 Dec 2026)](https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/)
+- [CVE-2026-94182 record (PaperCut)](https://cveawg.mitre.org/api/cve/CVE-2026-94182)
+- [CISA Known Exploited Vulnerabilities JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
 - [CVE-2026-160619 record (PaperCut)](https://cveawg.mitre.org/api/cve/CVE-2026-160619)
 - [CVE-2026-160620 record (PaperCut)](https://cveawg.mitre.org/api/cve/CVE-2026-160620)
 - [PaperCut Advance Notice: Security Update Scheduled for 29 December 2026 AEDT](https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/)
