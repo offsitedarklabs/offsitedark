@@ -4,8 +4,8 @@ slug: "halo-halopsa-halo2shell-unauthenticated-zero-day-dec-2026"
 date: 2026-12-27
 type: news
 category: news
-tags: [halo, halopsa, halo2shell, zero-day, rce, auth-bypass]
-excerpt: "Halo2Shell, a public unauthenticated exploit chain for self-hosted HaloPSA, is being used: Huntress saw exploitation from 08:47 UTC on 28 December 2026 and Halo confirms attacks on unpatched servers. Fixed in 2.250.115 (stable) and 2.264.9 (beta). Halo published IOC checks. No CVE. Not in CISA KEV."
+tags: [halo, halopsa, halo2shell, zero-day, rce, auth-bypass, kev, cve-2026-160777]
+excerpt: "Halo2Shell (CVE-2026-160777, CVSS 3.1 9.8), a public unauthenticated exploit chain for self-hosted HaloPSA, is being used: Huntress saw exploitation from 08:47 UTC on 28 December 2026 and Halo confirms attacks on unpatched servers. Fixed in 2.250.115 (stable) and 2.264.9 (beta). Added to CISA KEV on 31 December 2026, due 3 January 2027."
 source: "Halo"
 sourceUrl: "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
 draft: false
@@ -33,6 +33,8 @@ Halo took its hosted instances offline as a precaution and restored them after p
 
 ## Exploitation status
 
+**Update, 31 December 2026:** VulnCheck published **CVE-2026-160777** for the `/api/Tickets` bypass on 28 December (**CVSS 3.1 9.8**, `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H`; CVSS 4.0 9.3). The record says setting the Slack import flags `_isimport` and `_importtype` makes an anonymous request count as a trusted import, and nested `extra_actions` can run SQL as the HaloPSA database login. Affected: before 2.250.115, and beta 2.251.0 before 2.264.9. CISA added it to KEV in catalog `2026.12.31` on 31 December 2026, due 3 January 2027, with forensic triage required and ransomware use listed as Unknown. Sources: [CVE record](https://cveawg.mitre.org/api/cve/CVE-2026-160777), [CISA KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json). Listed in the [CISA KEV late-2026 index](/signals/cisa-kev-late-2026-cluster).
+
 - **In the wild:** Halo observed exploitation in some unpatched self-hosted instances. Halo says hosted instances show no evidence of compromise.
 - **Additional vulnerabilities:** At 09:41 CST on 28 December, Halo said it was not aware of any additional vulnerabilities affecting anonymous and unauthenticated endpoints, but still recommends keeping unauthenticated functionality disabled.
 - **Public exploit:** The Hacker News reported that researcher Sean Bales published the exploit chain on 27 December 2026. The code was not opened or validated here.
@@ -56,3 +58,5 @@ Halo took its hosted instances offline as a precaution and restored them after p
 - [Halo status: Zero day vulnerability found in the /api/tickets endpoint](https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306)
 - [The Hacker News: weekly security recap, 28 December 2026](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)
 - [CISA Known Exploited Vulnerabilities JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
+- [CVE record: CVE-2026-160777 (MITRE)](https://cveawg.mitre.org/api/cve/CVE-2026-160777)
+- [NVD: CVE-2026-160777](https://nvd.nist.gov/vuln/detail/CVE-2026-160777)

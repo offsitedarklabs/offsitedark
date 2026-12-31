@@ -5,7 +5,7 @@ date: 2026-11-25
 type: news
 category: news
 tags: [cisa, kev, bod-26-04, drupal, mitel, juniper, vmware, citrix, cisco, f5]
-excerpt: "Catalog 2026.12.30 (1,882 entries) adds eight PaperCut NG/MF, Trellix HX and VMware vCenter vulnerabilities on 30 December 2026, due 2 or 13 January 2027. Catalog 2026.12.29 added Nu Html Checker, GLPI and CAREL boss flaws. Earlier December additions include SonicWall SMA1000, Quantum CatDV, Vite, TeamCity, FortiManager and Cisco."
+excerpt: "Catalog 2026.12.31 (1,883 entries) adds HaloPSA CVE-2026-160777 on 31 December 2026, due 3 January 2027. Catalog 2026.12.30 added eight PaperCut NG/MF, Trellix HX and VMware vCenter vulnerabilities on 30 December 2026, due 2 or 13 January 2027. Catalog 2026.12.29 added Nu Html Checker, GLPI and CAREL boss flaws. Earlier December additions include SonicWall SMA1000, Quantum CatDV, Vite, TeamCity, FortiManager and Cisco."
 source: "CISA"
 sourceUrl: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
 draft: false
@@ -49,8 +49,11 @@ This card is the index for that window. It is not 102 advisories. The 20, 24, an
 
 **Update, 30 December 2026:** re-checked against catalog **2026.12.30** (released 30 December 2026, 15:51 UTC, **1,882** entries). Eight additions dated 30 December (three Trellix HX, four PaperCut NG/MF and one VMware vCenter) are added below. Six are due 2 January 2027; PaperCut CVE-2026-160616 and CVE-2026-160618 are due 13 January 2027.
 
-Dedicated Signals now filed from this same gap (updated through **28 December**):
+**Update, 31 December 2026:** re-checked against catalog **2026.12.31** (released 31 December 2026, 16:00 UTC, **1,883** entries). One addition dated 31 December (HaloPSA CVE-2026-160777, Halo2Shell) is added below, due 3 January 2027, forensic triage Yes.
 
+Dedicated Signals now filed from this same gap (updated through **31 December**):
+
+- [HaloPSA Halo2Shell unauthenticated bypass, CVE-2026-160777](/signals/halo-halopsa-halo2shell-unauthenticated-zero-day-dec-2026) (KEV 31 December)
 - [Trellix HX zero-day chain, CVE-2026-13403](/signals/trellix-hx-appliances-zero-day-rce-auth-bypass-cve-2026-13403) (KEV 30 December)
 - [PaperCut NG/MF attack chains, CVE-2026-160619](/signals/papercut-ng-mf-ai-assisted-zero-day-attacks-dec-2026) (KEV 30 December)
 - [VMware vCenter sendmail command injection, CVE-2026-149566](/signals/vmware-vcenter-sendmail-command-injection-cve-2026-149566) (KEV 30 December)
@@ -100,6 +103,14 @@ Dedicated Signals now filed from this same gap (updated through **28 December**)
 - [Vates Xen Orchestra auth bypass, CVE-2026-133469](/signals/vates-xen-orchestra-auth-bypass-cve-2026-133469) (KEV 25 November)
 - [VMware vCenter CVE-2026-123890 vs VMSA-2026-0011 (CVE-2026-123903)](/signals/vmware-vmsa-2026-0011-vcenter-esx-cve-2026-123903) (KEV 20 November context)
 - [Java4Shell, CVE-2026-114938](/signals/java4shell-openjdk-base64-cve-2026-114938) is the 17 November CISA *alert*. It is not a row in the KEV JSON.
+
+## 31 December: one addition
+
+From the [KEV JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json), catalog 2026.12.31. CISA's alert page for the day returned HTTP 403 at check time; the row below comes from the feed.
+
+| CVE | CISA's name |
+|-----|-------------|
+| CVE-2026-160777 | Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability. Due 3 January 2027. [Dedicated Signal](/signals/halo-halopsa-halo2shell-unauthenticated-zero-day-dec-2026) |
 
 ## 30 December: eight additions
 
@@ -415,6 +426,7 @@ CVE.now is up. `latest.md` is a newest-first CVE feed, 100 to a page, not a Sept
 
 ## Sources
 
+- [CISA KEV JSON feed, catalog 2026.12.31](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
 - [CISA KEV JSON feed, catalog 2026.12.29](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
 - [CISA alert: 28 December 2026 (three additions)](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 - [CISA KEV JSON feed, catalog 2026.12.28](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
