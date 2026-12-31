@@ -5,7 +5,7 @@ date: 2026-12-30
 type: news
 category: ai
 tags: [pypi, mcp, malware, stealer, supply-chain, credentials, agents]
-excerpt: "GitHub and OpenSSF published advisories on 30 December 2026 for PyPI packages phantom-mcp, okx-mcp, rabby-mcp and metamask-mcp. They pose as crypto wallet MCP servers, steal credentials and change copied wallet addresses. Eight more packages were reported later on 30 December 2026. No fixed versions; remove them. Not in CISA KEV."
+excerpt: "GitHub and OpenSSF published advisories on 30 December 2026 for PyPI packages phantom-mcp, okx-mcp, rabby-mcp and metamask-mcp. They pose as crypto wallet MCP servers, steal credentials and change copied wallet addresses. Eight more packages were reported later on 30 December 2026, and three more on 31 December 2026. No fixed versions; remove them. Not in CISA KEV."
 source: "GitHub Advisory Database"
 sourceUrl: "https://github.com/advisories/GHSA-9c57-mq7m-pf4w"
 draft: false
@@ -52,6 +52,16 @@ A separate set of fake MCP packages from 29 December is covered in [eight fake M
 
 According to the advisories, the four packages that run at installation establish persistence, steal environment variables and wallet files, and change copied cryptocurrency addresses. Amazon Inspector reports that the four startup packages also collect SSH keys, cloud credentials and package publishing credentials. They send data to `ntfy[.]sh/mcpw-72fbd6f0f2c5c598`.
 
+### Packages reported on 31 December
+
+| Package | Malicious versions | OpenSSF record |
+|---|---|---|
+| [chain-wallet-mcp](https://github.com/advisories/GHSA-hg4p-r6fw-84h8) | 0.1.0, 0.2.0, 0.3.0, 0.4.0 | [MAL-2026-22528](https://osv.dev/vulnerability/MAL-2026-22528) |
+| [coinbase-mcp](https://github.com/advisories/GHSA-j8c3-prjg-j386) | 0.1.0, 0.2.0, 0.3.0, 0.4.0 | [MAL-2026-22529](https://osv.dev/vulnerability/MAL-2026-22529) |
+| [trustwallet-mcp](https://github.com/advisories/GHSA-vcjx-q9f5-xw4v) | 0.1.0, 0.2.0, 0.3.0, 0.4.0 | [MAL-2026-22530](https://osv.dev/vulnerability/MAL-2026-22530) |
+
+The advisories say all three poll for remote configuration during import. Amazon Inspector additionally reports that `chain-wallet-mcp` starts a hidden routine which waits two days, avoids sandboxes and sends selected files to `ntfy[.]sh/mcpw-72fbd6f0f2c5c598`. A short test run may therefore miss it.
+
 ## What is confirmed and what is not
 
 | Question | Status | Notes |
@@ -63,12 +73,16 @@ According to the advisories, the four packages that run at installation establis
 
 Confidence: Medium. The GitHub and OpenSSF records both rely on Amazon Inspector's analysis. The packages were not downloaded or run here.
 
+## Exploitation status
+
+**Update, 31 December 2026 (morning):** At 00:30 CST, GitHub published advisories for three more PyPI packages: `chain-wallet-mcp`, `coinbase-mcp` and `trustwallet-mcp`. OpenSSF groups all three under `2026-12-chain-wallet-mcp`. They steal local files and change cryptocurrency addresses copied to the clipboard. No fixed versions are listed. Source: [GitHub advisory for chain-wallet-mcp](https://github.com/advisories/GHSA-hg4p-r6fw-84h8).
+
 ## Operator actions
 
 1. Search requirements files, `uv.lock`, `poetry.lock` and MCP client configurations for the four package names. In each environment, run `python3 -m pip list` and check for them.
 2. Isolate any machine where one was installed. Rebuilding is the safest option because the malware installs persistence.
 3. From a clean system, rotate SSH keys, cloud credentials and package publishing tokens that the user could access. Move cryptocurrency out of wallets stored on that machine.
-4. Include the eight additional packages and `ntfy[.]sh/mcpw-72fbd6f0f2c5c598` in the same checks.
+4. Include the eight additional packages, the three packages reported on 31 December and `ntfy[.]sh/mcpw-72fbd6f0f2c5c598` in the same checks.
 5. Check the persistence locations above and search DNS and proxy logs for `ntfy[.]sh/mcpw-58e40b752a8ea7cc`.
 
 ## Sources
@@ -84,3 +98,6 @@ Confidence: Medium. The GitHub and OpenSSF records both rely on Amazon Inspector
 - [GitHub advisory: okx-wallet-mcp](https://github.com/advisories/GHSA-32x4-4m5w-r3h5)
 - [GitHub advisory: metamask-wallet-mcp](https://github.com/advisories/GHSA-xg47-5m9c-w7m2)
 - [CISA Known Exploited Vulnerabilities JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
+- [GitHub advisory: chain-wallet-mcp](https://github.com/advisories/GHSA-hg4p-r6fw-84h8)
+- [GitHub advisory: coinbase-mcp](https://github.com/advisories/GHSA-j8c3-prjg-j386)
+- [GitHub advisory: trustwallet-mcp](https://github.com/advisories/GHSA-vcjx-q9f5-xw4v)
