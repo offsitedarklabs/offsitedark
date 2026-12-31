@@ -5,13 +5,15 @@ date: 2026-12-02
 type: news
 category: ai
 tags: [anthropic, openai, nsa, cryptography, post-quantum, chrome, tls]
-excerpt: "On 5 December Anthropic and OpenAI said unreleased models at both labs separately found weaknesses in the math behind some cryptography that protects the internet, the discoveries NSA cited on 2 December when it told National Security Systems to move to post-quantum crypto now. Algorithms not named, no public attack. No CVE. Not in CISA KEV."
+excerpt: "On 5 December Anthropic and OpenAI said their models found weaknesses in cryptography protecting the internet. On 30 December US agencies named the algorithms to replace first, including DSA, older Diffie-Hellman groups, P-256 and Ed25519. No public attack reported. No CVE. Not in CISA KEV."
 source: "Anthropic and OpenAI"
 sourceUrl: "https://www.anthropic.com/news/joint-statement-cryptography"
 draft: false
 ---
 
 ## Summary
+
+**Update, 30 December 2026:** ODNI, ONCD, NSA, CISA and NIST published a [follow-up joint statement](https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography) naming the algorithms to migrate from first. DSA, deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24) and elliptic curve pairing-based cryptography are described as the most vulnerable and should be mitigated immediately. The agencies also call for a quick transition away from prime field elliptic curves other than P-384 and P-521, giving ECDH P-256, ECDSA P-256 and Ed25519 as examples.
 
 On **5 December 2026** Anthropic and OpenAI published the same joint statement on both of their sites. While testing unreleased models in recent months, researchers at each lab **separately** found weaknesses in some of the cryptography that protects the internet. The statement says the weaknesses sit "in the underlying mathematics and have always existed", that they do not affect NIST's post-quantum standards, and that they are not an immediate threat to the public.
 
@@ -27,7 +29,7 @@ Status: disclosure without technical detail. No CVE, no advisory against a produ
 |----------|--------|-------|
 | AI models at Anthropic and OpenAI found weaknesses in deployed cryptography | Confirmed by both labs | Joint statement, 5 December 2026 |
 | These are the discoveries behind NSA's 2 December PQC push | Confirmed by both labs | NSA's release says frontier AI companies disclosed discoveries; it does not name them |
-| Which algorithms | Not disclosed | Withheld by agreement with the US government, per the statement |
+| Which algorithms | Named by US agencies on 30 December | DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime field elliptic curves other than P-384 and P-521. The 5 December statement from the labs did not name them |
 | NIST PQC standards affected | No, per both labs | The statement says the new standards rely on different math |
 | Related to Anthropic's lattice cryptography papers | No, per both labs | The statement says they are unrelated |
 | Chrome's ECDSA P-256 CA distrust is connected | Not confirmed | Google's 3 December post cites "increased urgency" and "emerging attacks" but does not mention the labs |
@@ -39,11 +41,13 @@ Separately, Chrome's security team said on **3 December 2026** that from **15 Ma
 
 ## Operator actions
 
+The 30 December statement says to migrate to NIST's post-quantum standards on an accelerated timeline. As an interim step, use algorithms that remain approved in NIST's revised cryptographic guidelines. National security systems should use CNSA 2.0, or CNSA 1.0 until CNSA 2.0 is possible. The agencies say to prioritize high-value assets, long-lived sensitive data, keys used for trust infrastructure and authentication, and internet-facing systems.
+
 1. Check every certificate chain you serve for an ECDSA P-256 CA certificate (root, intermediate or cross-sign). `openssl s_client -connect host:443 -showcerts` and `openssl x509 -noout -text` on each CA cert show `ASN1 OID: prime256v1` for P-256. Talk to your CA or host about a replacement chain before 15 March 2027.
 2. Turn on hybrid `X25519MLKEM768` key exchange where your TLS stack supports it.
 3. Follow NSA's three steps even outside NSS: inventory cryptographic dependencies (public-key algorithms, signatures, firmware validation), assess risk, triage. Put firmware signing and hardware roots of trust first, because they are the hardest to change after purchase.
 4. Ask vendors for their PQC roadmap and write CNSA 2.0 or PQC support into new purchases.
-5. Do not act on rumours about which algorithm "broke". Nothing in the primary sources names one.
+5. Use the list in the 30 December government statement rather than rumours about which algorithm "broke".
 
 ## Sources
 
@@ -52,3 +56,5 @@ Separately, Chrome's security team said on **3 December 2026** that from **15 Ma
 - [NSA: Advises immediate transition to post-quantum cryptography (2 Dec 2026)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 - [Google Chrome Security: Keeping HTTPS connections safe in Chrome (3 Dec 2026)](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
 - [BleepingComputer: Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/)
+- [CISA: USG Follow-Up Joint Statement on Post Quantum Cryptography (30 Dec 2026)](https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography)
+- [NIST: USG Follow-Up Joint Statement on Post Quantum Cryptography (30 Dec 2026)](https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography)

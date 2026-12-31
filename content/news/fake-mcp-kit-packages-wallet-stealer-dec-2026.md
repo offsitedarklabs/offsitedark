@@ -51,6 +51,8 @@ Confidence: High that the listed packages are malicious. The advisories are from
 3. From a clean system, move any cryptocurrency held in wallets on that machine and rotate credentials the user could access.
 4. Check DNS, proxy and firewall logs for `system-utility[.]blackpearlevents[.]com[.]ng` and block it.
 
+Another set of malicious PyPI packages is covered in [four fake crypto wallet MCP packages](/signals/pypi-fake-wallet-mcp-packages-stealer-dec-2026).
+
 ## Sources
 
 - [GitHub advisory: mcp-sequential-thinking-kit](https://github.com/advisories/GHSA-qq8q-36mc-3f3r)
