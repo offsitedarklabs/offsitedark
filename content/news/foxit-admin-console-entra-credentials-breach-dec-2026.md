@@ -5,7 +5,7 @@ date: 2026-12-31
 type: news
 category: news
 tags: [foxit, foxit-admin-console, microsoft-entra-id, breach, auth-bypass, credentials]
-excerpt: "Foxit confirmed that attackers used a cross-tenant authorization flaw in Foxit Admin Console to access customer integration credentials. Foxit later confirmed unauthorized access to Foxit eSign, document downloads and access to some account sign-in tokens. The emergency hotfix does not revoke those credentials. Actively Exploited. Not in CISA KEV."
+excerpt: "Foxit confirmed that attackers used a cross-tenant authorization flaw in Foxit Admin Console to access customer integration credentials. Foxit estimates that 4,500 to 5,000 organisations may have had identity provider credentials exposed and says the incident is not fully contained. Actively Exploited. Not in CISA KEV."
 source: "Foxit"
 sourceUrl: "https://www.foxit.com/support/security-advisories/"
 draft: false
@@ -22,7 +22,7 @@ Foxit Admin Console customers using Microsoft Entra ID directory synchronization
 | How did attackers get in? | Confirmed by Foxit | A cross-tenant authorization vulnerability in Foxit Admin Console. Foxit gave no CVE ID |
 | When did it start? | Reported by Foxit | Linked unauthorized activity dates to 24 November 2026. Foxit detected unusual activity on 29 December at 4:52 PM CST |
 | Were stolen credentials used? | Confirmed | Foxit observed unauthorized sign-ins to Microsoft Entra ID applications. eSentire said it notified customers where it observed successful use of a secret |
-| How many customers are affected? | Unknown | Foxit is investigating affected customers, other accessed data and other integrations |
+| How many customers are affected? | Estimated by Foxit | As of 1 January 2027, Foxit estimates that 4,500 to 5,000 organisations may have had identity provider credentials exposed. See the 2 January 2027 count update below |
 | Who carried out the attack? | Unknown | Foxit calls it a coordinated cyberattack and names no threat actor |
 
 What an exposed client secret can access depends on the application's permissions. Foxit says it may allow access to directory information through Microsoft Graph. An Azure role, mail permissions or any write permission requires a priority investigation.
@@ -37,6 +37,8 @@ What an exposed client secret can access depends on the application's permission
 **Update, 2 January 2027:** Foxit's status page update of 1 January 2027, posted at 2:16 PM CST (20:16 UTC), expands the incident. Foxit confirmed unauthorized access to Foxit eSign accounts, document downloads and unauthorized use of certain eSign API credentials. It is still investigating whether additional API keys were exposed. Foxit also identified potential exposure of additional customer integration settings and credentials, including those for Microsoft, Google and Okta.
 
 Foxit confirmed unauthorized access to certain Foxit Account user email addresses and sign-in tokens. It says resetting a password alone does not end existing sessions and that it is working to invalidate affected tokens. Foxit gave no count of affected customers or organisations. Source: [Foxit Status](https://status.foxit.com/).
+
+**Update, 2 January 2027:** Foxit's advisory now gives counts, based on information available as of 1 January 2027. Sign-on configuration information for approximately 11,000 customer organisations may have been accessed. Within that group, Foxit estimates that 4,500 to 5,000 organisations may have had identity provider credentials exposed. At least 114 organisations have reported actual or attempted unauthorized use of credentials. Foxit also identified unauthorized access to 920 Foxit eSign accounts, approximately 889 of them trial accounts. It confirmed 52 unauthorized document downloads from internal Foxit test accounts and says none of those documents included customer information. Foxit says the incident has not yet been fully contained. Source: [Foxit security advisory](https://www.foxit.com/support/security-advisories/).
 
 ## Operator actions
 
