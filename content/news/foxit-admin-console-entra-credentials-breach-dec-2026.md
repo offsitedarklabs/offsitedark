@@ -5,7 +5,7 @@ date: 2026-12-31
 type: news
 category: news
 tags: [foxit, foxit-admin-console, microsoft-entra-id, breach, auth-bypass, credentials]
-excerpt: "Foxit confirmed that attackers used a cross-tenant authorization flaw in Foxit Admin Console to access customer integration credentials. The emergency hotfix does not revoke those credentials. Actively Exploited. Not in CISA KEV."
+excerpt: "Foxit confirmed that attackers used a cross-tenant authorization flaw in Foxit Admin Console to access customer integration credentials. Foxit later confirmed unauthorized access to Foxit eSign, document downloads and access to some account sign-in tokens. The emergency hotfix does not revoke those credentials. Actively Exploited. Not in CISA KEV."
 source: "Foxit"
 sourceUrl: "https://www.foxit.com/support/security-advisories/"
 draft: false
@@ -34,6 +34,10 @@ What an exposed client secret can access depends on the application's permission
 - **KEV:** no CVE was announced. Not in CISA KEV.
 - **Confidence:** High. Foxit and eSentire both report misuse of customer credentials.
 
+**Update, 2 January 2027:** Foxit's status page update of 1 January 2027, posted at 2:16 PM CST (20:16 UTC), expands the incident. Foxit confirmed unauthorized access to Foxit eSign accounts, document downloads and unauthorized use of certain eSign API credentials. It is still investigating whether additional API keys were exposed. Foxit also identified potential exposure of additional customer integration settings and credentials, including those for Microsoft, Google and Okta.
+
+Foxit confirmed unauthorized access to certain Foxit Account user email addresses and sign-in tokens. It says resetting a password alone does not end existing sessions and that it is working to invalidate affected tokens. Foxit gave no count of affected customers or organisations. Source: [Foxit Status](https://status.foxit.com/).
+
 ## Operator actions
 
 1. In the Entra admin center, open App registrations, select the Foxit directory synchronization application and open Certificates & secrets. Delete its client secret and any replacement or older Foxit secrets. Do this even if you have not seen suspicious activity.
@@ -43,10 +47,14 @@ What an exposed client secret can access depends on the application's permission
 5. Check the application's API permissions and Azure roles. Review Entra audit logs, Microsoft Graph activity logs and, where applicable, the Azure Activity Log for data access, new credentials or permission changes. eSentire notes that already issued tokens remain valid until they expire, in approximately one hour.
 6. If you manage multiple customers, review every customer's integrations. For another exposed integration, revoke its credential in the connected service and pause the integration.
 
+7. Foxit eSign API users: replace API credentials and access tokens. After updating integrations, confirm that the old credentials no longer work, as Foxit instructs.
+8. Review Microsoft, Google and Okta integration logs for unexpected activity. Keep Microsoft directory synchronization paused until Foxit confirms it is safe to resume. Foxit says it will provide separate guidance for Google, Okta and other affected integrations.
+
 Related: [Zapier Looker breach](/signals/zapier-looker-customer-credentials-breach-dec-2026) exposed credentials to connected services.
 
 ## Sources
 
 - [Foxit security advisory, 31 December 2026](https://www.foxit.com/support/security-advisories/)
+- [Foxit Status: Data Security Incident, update of 1 January 2027](https://status.foxit.com/)
 - [eSentire: Foxit application secrets used to access Microsoft cloud environments](https://www.esentire.com/security-advisories/foxit-application-secrets-used-to-access-microsoft-cloud-environments)
 - [CISA Known Exploited Vulnerabilities JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)
